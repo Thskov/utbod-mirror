@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated": "2026-12-10T22:30:15Z",
+  "generated": "2026-12-11T06:30:01Z",
   "collection_complete": false,
   "maintenance": {
     "collection_complete": false,
@@ -20,7 +20,6 @@
     },
     "not_covered": {
       "ff7": "Bounded supplementary coverage: latest RSS items only; title/preview evidence, no full-article or subscription access, no historical archive search. 0 eligible in-window records; zero may be normal after filtering.",
-      "vf": "Incomplete: 2 relevant records rejected without verified publication dates.",
       "skessuhorn": "Incomplete: 1 relevant records rejected without verified publication dates.",
       "husavik-news-coverage": "Bounded latest RSS title/preview intake; no full-article or historical completeness claim; primary project/contract verification remains required.",
       "landsvirkjun": "Incomplete: 7 relevant records rejected without verified publication dates.",
@@ -76,8 +75,8 @@
     "completeness_reason": "Bounded source/listing/detail coverage; source failures and limitations are distinct. No full source-discovery or historical completeness claim."
   },
   "window": {
-    "from": "2026-11-10",
-    "to": "2026-12-10"
+    "from": "2026-11-11",
+    "to": "2026-12-11"
   },
   "coverage": {
     "issuer_disclosures": [
@@ -152,12 +151,12 @@
       "counts_by_sector": {
         "tourism-infrastructure": 5,
         "aquaculture-fish-production": 9,
-        "datacentres-infrastructure": 4
+        "datacentres-infrastructure": 3
       },
       "counts_by_eligible_iceland_project_evidence": {
         "tourism-infrastructure": 2,
         "aquaculture-fish-production": 3,
-        "datacentres-infrastructure": 4
+        "datacentres-infrastructure": 3
       },
       "counts_by_current_dated_signal": {
         "tourism-infrastructure": 1,
@@ -612,16 +611,13 @@
   },
   "learning": {
     "register": "../data/istak-learned-projects.json",
-    "new_or_seen_istak_projects": [
-      "Borealis Data Center"
-    ]
+    "new_or_seen_istak_projects": []
   },
   "sources": {
     "not_covered": {
       "byggingar-article-detail-1": "Byggingar own headline/body unavailable",
       "ff7": "Bounded supplementary coverage: latest RSS items only; title/preview evidence, no full-article or subscription access, no historical archive search. 0 eligible in-window records; zero may be normal after filtering.",
       "mbl": "HTTP Error 403: Forbidden",
-      "vf": "Incomplete: 2 relevant records rejected without verified publication dates.",
       "skessuhorn": "Incomplete: 1 relevant records rejected without verified publication dates.",
       "husavik-news-coverage": "Bounded latest RSS title/preview intake; no full-article or historical completeness claim; primary project/contract verification remains required.",
       "landsvirkjun": "Incomplete: 7 relevant records rejected without verified publication dates.",
@@ -695,7 +691,7 @@
         "evidence_url": "https://www.fishfarmermagazine.com/news/norway-export-funder-serves-up-142-million-for-two-iceland-aqua-projects",
         "seen_count": 2,
         "first_seen": "2026-11-23T18:35:49Z",
-        "last_seen": "2026-12-10T22:30:15Z",
+        "last_seen": "2026-12-11T06:30:01Z",
         "reason": "repeated unknown entity found in generated news items",
         "status": "pending"
       },
@@ -707,7 +703,7 @@
         "evidence_url": "https://www.geosalmo.com/news/geosalmo-environmental-assessment-confirmed",
         "seen_count": 4,
         "first_seen": "2026-11-13T06:30:01Z",
-        "last_seen": "2026-12-10T22:30:15Z",
+        "last_seen": "2026-12-11T06:30:01Z",
         "reason": "repeated unknown entity found in generated news items",
         "status": "pending"
       },
@@ -731,7 +727,7 @@
         "evidence_url": "https://mfn.se/one/a/kaldvik/kaldvik-as-kldvk-q3-2026-quarterly-update-fe238732.iframe",
         "seen_count": 1,
         "first_seen": "2026-11-23T18:35:49Z",
-        "last_seen": "2026-12-10T22:30:15Z",
+        "last_seen": "2026-12-11T06:30:01Z",
         "reason": "repeated unknown entity found in generated news items",
         "status": "pending"
       },
@@ -743,7 +739,7 @@
         "evidence_url": "https://www.landbasedaq.com/iceland-land-based-salmon-farming-laxey/laxey-secures-266m-in-financing-deals/2223091",
         "seen_count": 2,
         "first_seen": "2026-10-29T08:17:48Z",
-        "last_seen": "2026-12-10T22:30:15Z",
+        "last_seen": "2026-12-11T06:30:01Z",
         "reason": "unknown entity found in generated news items",
         "status": "pending"
       },
@@ -767,7 +763,7 @@
         "evidence_url": "https://sedlabanki.is/frettir-og-utgefid-efni/grein/yfirlysing-fjarmalastodugleikanefndar-9-desember-2026",
         "seen_count": 4,
         "first_seen": "2026-11-02T17:18:17Z",
-        "last_seen": "2026-12-10T22:30:15Z",
+        "last_seen": "2026-12-11T06:30:01Z",
         "reason": "unknown entity found in generated news items",
         "status": "pending"
       },
@@ -785,8 +781,34 @@
       }
     ]
   },
-  "count": 116,
+  "count": 109,
   "items": [
+    {
+      "id": "news:braggi:vidburdur-idan-2054",
+      "lane": "news",
+      "category": "investment",
+      "title": "Garðurinn – skipulag og plöntunotkun",
+      "entity": "braggi.is",
+      "date": "2026-12-11",
+      "summary": "2027-04-10 · Garðyrkjuskólinn · Námskeið fyrir alla sem eiga eða vinna í görðum og vilja fræðast um helstu atriði varðandi skipulag og plöntuval í garðinum.",
+      "url": "https://braggi.is/vidburdur-idan-2054/",
+      "outlet": "braggi.is",
+      "source": "braggi",
+      "is_new": true,
+      "sector_tags": [],
+      "sector_eligibility": {
+        "iceland_project_evidence": false,
+        "facility_relevance": false,
+        "project_eligible": false,
+        "eligibility_reason": "no_material_sector_evidence",
+        "current_dated_signal": false,
+        "source_date": "2026-12-11",
+        "assessed_on": "2026-12-11",
+        "new_milestone_verified": false,
+        "newsletter_ready": false,
+        "editorial_review": "required; evidence tags do not verify project identity, stage or a new milestone"
+      }
+    },
     {
       "id": "news:vb:rumir-136-milljardar-til-nyskopunarverkefna",
       "lane": "news",
@@ -807,7 +829,7 @@
         "eligibility_reason": "no_material_sector_evidence",
         "current_dated_signal": false,
         "source_date": "2026-12-10",
-        "assessed_on": "2026-12-10",
+        "assessed_on": "2026-12-11",
         "new_milestone_verified": false,
         "newsletter_ready": false,
         "editorial_review": "required; evidence tags do not verify project identity, stage or a new milestone"
@@ -833,7 +855,7 @@
         "eligibility_reason": "no_material_sector_evidence",
         "current_dated_signal": false,
         "source_date": "2026-12-10",
-        "assessed_on": "2026-12-10",
+        "assessed_on": "2026-12-11",
         "new_milestone_verified": false,
         "newsletter_ready": false,
         "editorial_review": "required; evidence tags do not verify project identity, stage or a new milestone"
@@ -862,7 +884,7 @@
         "eligibility_reason": "eligible_project_context",
         "current_dated_signal": true,
         "source_date": "2026-12-10",
-        "assessed_on": "2026-12-10",
+        "assessed_on": "2026-12-11",
         "new_milestone_verified": false,
         "newsletter_ready": false,
         "editorial_review": "required; evidence tags do not verify project identity, stage or a new milestone"
@@ -900,7 +922,7 @@
         "eligibility_reason": "eligible_project_context",
         "current_dated_signal": true,
         "source_date": "2026-12-10",
-        "assessed_on": "2026-12-10",
+        "assessed_on": "2026-12-11",
         "new_milestone_verified": false,
         "newsletter_ready": false,
         "editorial_review": "required; evidence tags do not verify project identity, stage or a new milestone"
@@ -930,7 +952,7 @@
         "eligibility_reason": "no_material_sector_evidence",
         "current_dated_signal": false,
         "source_date": "2026-12-10",
-        "assessed_on": "2026-12-10",
+        "assessed_on": "2026-12-11",
         "new_milestone_verified": false,
         "newsletter_ready": false,
         "editorial_review": "required; evidence tags do not verify project identity, stage or a new milestone"
@@ -960,7 +982,7 @@
         "eligibility_reason": "no_material_sector_evidence",
         "current_dated_signal": false,
         "source_date": "2026-12-10",
-        "assessed_on": "2026-12-10",
+        "assessed_on": "2026-12-11",
         "new_milestone_verified": false,
         "newsletter_ready": false,
         "editorial_review": "required; evidence tags do not verify project identity, stage or a new milestone"
@@ -990,7 +1012,7 @@
         "eligibility_reason": "no_material_sector_evidence",
         "current_dated_signal": false,
         "source_date": "2026-12-10",
-        "assessed_on": "2026-12-10",
+        "assessed_on": "2026-12-11",
         "new_milestone_verified": false,
         "newsletter_ready": false,
         "editorial_review": "required; evidence tags do not verify project identity, stage or a new milestone"
@@ -1016,59 +1038,7 @@
         "eligibility_reason": "no_material_sector_evidence",
         "current_dated_signal": false,
         "source_date": "2026-12-10",
-        "assessed_on": "2026-12-10",
-        "new_milestone_verified": false,
-        "newsletter_ready": false,
-        "editorial_review": "required; evidence tags do not verify project identity, stage or a new milestone"
-      }
-    },
-    {
-      "id": "news:braggi:staekkun-reits-fyrir-hjukrunarheimili-a-eskifirdi",
-      "lane": "news",
-      "category": "investment",
-      "title": "Stækkun reits fyrir hjúkrunarheimili á Eskifirði",
-      "entity": "braggi.is",
-      "date": "2026-12-10",
-      "summary": "Fjarðabyggð kynnir nú lýsingu og tillögu á vinnslustigi um breytingu á Aðalskipulagi Fjarðabyggðar 2020-2040 vegna stækkunar á reit hjúkrunarheimilisins Hulduhlíðar á Eskifirði. Samkvæmt framkvæmdaáætlun ríkisins um uppbyggingu hjúkrunarheimila er áf",
-      "url": "https://braggi.is/staekkun-reits-fyrir-hjukrunarheimili-a-eskifirdi/",
-      "outlet": "braggi.is",
-      "source": "braggi",
-      "is_new": true,
-      "sector_tags": [],
-      "sector_eligibility": {
-        "iceland_project_evidence": false,
-        "facility_relevance": false,
-        "project_eligible": false,
-        "eligibility_reason": "no_material_sector_evidence",
-        "current_dated_signal": false,
-        "source_date": "2026-12-10",
-        "assessed_on": "2026-12-10",
-        "new_milestone_verified": false,
-        "newsletter_ready": false,
-        "editorial_review": "required; evidence tags do not verify project identity, stage or a new milestone"
-      }
-    },
-    {
-      "id": "news:braggi:skrifad-undir-verksamning-um-byggingu-nys-leikskolahusnaedis-skyjaborgar",
-      "lane": "news",
-      "category": "project",
-      "title": "Skrifað undir verksamning um byggingu nýs leikskólahúsnæðis Skýjaborgar",
-      "entity": "braggi.is",
-      "date": "2026-12-10",
-      "summary": "Skrifað hefur verið undir verksamning við Landris Byggingar ehf. og Reisingu Byggingarfélag ehf. um byggingu nýs húsnæðis fyrir leikskólann Skýjaborg að Innrimel 7 í Melahverfi. Samningsupphæðin nemur rúmum 897 milljónum króna, sem samsvarar 91,1% af",
-      "url": "https://braggi.is/skrifad-undir-verksamning-um-byggingu-nys-leikskolahusnaedis-skyjaborgar/",
-      "outlet": "braggi.is",
-      "source": "braggi",
-      "is_new": true,
-      "sector_tags": [],
-      "sector_eligibility": {
-        "iceland_project_evidence": false,
-        "facility_relevance": false,
-        "project_eligible": false,
-        "eligibility_reason": "no_material_sector_evidence",
-        "current_dated_signal": false,
-        "source_date": "2026-12-10",
-        "assessed_on": "2026-12-10",
+        "assessed_on": "2026-12-11",
         "new_milestone_verified": false,
         "newsletter_ready": false,
         "editorial_review": "required; evidence tags do not verify project identity, stage or a new milestone"
@@ -1094,7 +1064,7 @@
         "eligibility_reason": "no_material_sector_evidence",
         "current_dated_signal": false,
         "source_date": "2026-12-10",
-        "assessed_on": "2026-12-10",
+        "assessed_on": "2026-12-11",
         "new_milestone_verified": false,
         "newsletter_ready": false,
         "editorial_review": "required; evidence tags do not verify project identity, stage or a new milestone"
@@ -1120,7 +1090,7 @@
         "eligibility_reason": "no_material_sector_evidence",
         "current_dated_signal": false,
         "source_date": "2026-12-10",
-        "assessed_on": "2026-12-10",
+        "assessed_on": "2026-12-11",
         "new_milestone_verified": false,
         "newsletter_ready": false,
         "editorial_review": "required; evidence tags do not verify project identity, stage or a new milestone"
@@ -1146,137 +1116,33 @@
         "eligibility_reason": "no_material_sector_evidence",
         "current_dated_signal": false,
         "source_date": "2026-12-10",
-        "assessed_on": "2026-12-10",
+        "assessed_on": "2026-12-11",
         "new_milestone_verified": false,
         "newsletter_ready": false,
         "editorial_review": "required; evidence tags do not verify project identity, stage or a new milestone"
       }
     },
     {
-      "id": "news:braggi:grunnskoli-hnodraholti-deiliskipulag",
-      "lane": "news",
-      "category": "investment",
-      "title": "Grunnskóli Hnoðraholti - Deiliskipulag",
-      "entity": "braggi.is",
-      "date": "2026-12-10",
-      "summary": "Í Garðabæ er unnið að nýju deiliskipulagi fyrir grunnskóla í Hnoðraholti, en svæðið er skilgreint fyrir samfélagsþjónustu í gildandi aðalskipulagi bæjarins. Samkvæmt fyrirliggjandi gögnum verður skólalóðin 15.898 fermetrar að stærð og er þar gert ráð",
-      "url": "https://braggi.is/grunnskoli-hnodraholti-deiliskipulag/",
-      "outlet": "braggi.is",
-      "source": "braggi",
-      "is_new": true,
-      "sector_tags": [],
-      "sector_eligibility": {
-        "iceland_project_evidence": false,
-        "facility_relevance": false,
-        "project_eligible": false,
-        "eligibility_reason": "no_material_sector_evidence",
-        "current_dated_signal": false,
-        "source_date": "2026-12-10",
-        "assessed_on": "2026-12-10",
-        "new_milestone_verified": false,
-        "newsletter_ready": false,
-        "editorial_review": "required; evidence tags do not verify project identity, stage or a new milestone"
-      }
-    },
-    {
-      "id": "news:braggi:galtalaekur-2-heidalond-br-a-ask",
-      "lane": "news",
-      "category": "investment",
-      "title": "Galtalækur 2 Heiðalönd, br á ask",
-      "entity": "braggi.is",
-      "date": "2026-12-10",
-      "summary": "Sveitarstjórn Rangárþings ytra hefur samþykkt að kynna sameiginlega skipulagslýsingu vegna fyrirhugaðrar breytingar á aðalskipulagi sveitarfélagsins og gerðar nýs deiliskipulags í landi Galtalækjar 2, Heiðalöndum. Breytingin nær til um tíu lóða á neð",
-      "url": "https://braggi.is/galtalaekur-2-heidalond-br-a-ask/",
-      "outlet": "braggi.is",
-      "source": "braggi",
-      "is_new": true,
-      "sector_tags": [],
-      "sector_eligibility": {
-        "iceland_project_evidence": false,
-        "facility_relevance": false,
-        "project_eligible": false,
-        "eligibility_reason": "no_material_sector_evidence",
-        "current_dated_signal": false,
-        "source_date": "2026-12-10",
-        "assessed_on": "2026-12-10",
-        "new_milestone_verified": false,
-        "newsletter_ready": false,
-        "editorial_review": "required; evidence tags do not verify project identity, stage or a new milestone"
-      }
-    },
-    {
-      "id": "news:braggi:gaddstadaeyja-br-a-ask-endurauglysing",
-      "lane": "news",
-      "category": "investment",
-      "title": "Gaddstaðaeyja br á ask. Endurauglýsing",
-      "entity": "braggi.is",
-      "date": "2026-12-10",
-      "summary": "Sveitarstjórn Rangárþings ytra hefur samþykkt að auglýsa að nýju uppfærða tillögu að breytingu á aðalskipulagi sveitarfélagsins 2016–2028 fyrir Gaddstaðaeyju. Samhliða aðalskipulagstillögunni er einnig auglýst aðliggjandi deiliskipulagstillaga fyrir",
-      "url": "https://braggi.is/gaddstadaeyja-br-a-ask-endurauglysing/",
-      "outlet": "braggi.is",
-      "source": "braggi",
-      "is_new": true,
-      "sector_tags": [],
-      "sector_eligibility": {
-        "iceland_project_evidence": false,
-        "facility_relevance": false,
-        "project_eligible": false,
-        "eligibility_reason": "no_material_sector_evidence",
-        "current_dated_signal": false,
-        "source_date": "2026-12-10",
-        "assessed_on": "2026-12-10",
-        "new_milestone_verified": false,
-        "newsletter_ready": false,
-        "editorial_review": "required; evidence tags do not verify project identity, stage or a new milestone"
-      }
-    },
-    {
-      "id": "news:braggi:fullur-salur-a-ibuafundi-um-fljotagong",
+      "id": "news:braggi:hundrad-ar-fra-byggingu-steinsteypuhussins-vid-eyrarlandsveg-20-a-akur-806519d9",
       "lane": "news",
       "category": "project",
-      "title": "Fullur salur á íbúafundi um Fljótagöng",
+      "title": "Hundrað ár frá byggingu steinsteypuhússins við Eyrarlandsveg 20 á Akureyri",
       "entity": "braggi.is",
       "date": "2026-12-10",
-      "summary": "Fyrirhuguð Fljótagöng fela í sér gerð rúmlega fimm kílómetra langra jarðganga á milli Nautadals í Fljótum og Hólsdals í Siglufirði, ásamt endurbyggingu á hluta Siglufjarðarvegar og lagningu nýrra tengivega. Vegalengdin á milli byggðarlaganna mun styt",
-      "url": "https://braggi.is/fullur-salur-a-ibuafundi-um-fljotagong/",
+      "summary": "Steinsteypt íbúðarhús við Eyrarlandsveg 20 á Akureyri á hundrað ára byggingarafmæli á þessu ári. Jóhannes Jónasson reisti húsið árið 1926 eftir teikningum Tryggva Jónatanssonar múrarameistara, að því er fram kemur í pistli Arnórs Blika Hallmundssonar",
+      "url": "https://braggi.is/hundrad-ar-fra-byggingu-steinsteypuhussins-vid-eyrarlandsveg-20-a-akur-806519d9/",
       "outlet": "braggi.is",
       "source": "braggi",
       "is_new": true,
       "sector_tags": [],
       "sector_eligibility": {
-        "iceland_project_evidence": false,
+        "iceland_project_evidence": true,
         "facility_relevance": false,
         "project_eligible": false,
         "eligibility_reason": "no_material_sector_evidence",
         "current_dated_signal": false,
         "source_date": "2026-12-10",
-        "assessed_on": "2026-12-10",
-        "new_milestone_verified": false,
-        "newsletter_ready": false,
-        "editorial_review": "required; evidence tags do not verify project identity, stage or a new milestone"
-      }
-    },
-    {
-      "id": "news:braggi:framkvaemdir-vid-brandskjol-hafnar",
-      "lane": "news",
-      "category": "project",
-      "title": "Framkvæmdir við Brandskjól hafnar",
-      "entity": "braggi.is",
-      "date": "2026-12-10",
-      "summary": "Jarðvinna og lagnagerð fyrir nýtt íbúðahverfi í Brandskjólum er hafin eftir að fyrsta skóflustungan var tekin hinn 10. desember. Sveitarstjórn Strandabyggðar var viðstödd athöfnina þegar Dagrún Fanný Liljarsdóttir sveitarstjóri hóf verkið formlega.",
-      "url": "https://braggi.is/framkvaemdir-vid-brandskjol-hafnar/",
-      "outlet": "braggi.is",
-      "source": "braggi",
-      "is_new": true,
-      "sector_tags": [],
-      "sector_eligibility": {
-        "iceland_project_evidence": false,
-        "facility_relevance": false,
-        "project_eligible": false,
-        "eligibility_reason": "no_material_sector_evidence",
-        "current_dated_signal": false,
-        "source_date": "2026-12-10",
-        "assessed_on": "2026-12-10",
+        "assessed_on": "2026-12-11",
         "new_milestone_verified": false,
         "newsletter_ready": false,
         "editorial_review": "required; evidence tags do not verify project identity, stage or a new milestone"
@@ -1302,7 +1168,7 @@
         "eligibility_reason": "no_material_sector_evidence",
         "current_dated_signal": false,
         "source_date": "2026-12-10",
-        "assessed_on": "2026-12-10",
+        "assessed_on": "2026-12-11",
         "new_milestone_verified": false,
         "newsletter_ready": false,
         "editorial_review": "required; evidence tags do not verify project identity, stage or a new milestone"
@@ -1328,7 +1194,7 @@
         "eligibility_reason": "no_material_sector_evidence",
         "current_dated_signal": false,
         "source_date": "2026-12-10",
-        "assessed_on": "2026-12-10",
+        "assessed_on": "2026-12-11",
         "new_milestone_verified": false,
         "newsletter_ready": false,
         "editorial_review": "required; evidence tags do not verify project identity, stage or a new milestone"
@@ -1354,7 +1220,7 @@
         "eligibility_reason": "no_material_sector_evidence",
         "current_dated_signal": false,
         "source_date": "2026-12-10",
-        "assessed_on": "2026-12-10",
+        "assessed_on": "2026-12-11",
         "new_milestone_verified": false,
         "newsletter_ready": false,
         "editorial_review": "required; evidence tags do not verify project identity, stage or a new milestone"
@@ -1380,7 +1246,7 @@
         "eligibility_reason": "no_material_sector_evidence",
         "current_dated_signal": false,
         "source_date": "2026-12-10",
-        "assessed_on": "2026-12-10",
+        "assessed_on": "2026-12-11",
         "new_milestone_verified": false,
         "newsletter_ready": false,
         "editorial_review": "required; evidence tags do not verify project identity, stage or a new milestone"
@@ -1412,7 +1278,7 @@
         "eligibility_reason": "eligible_project_context",
         "current_dated_signal": true,
         "source_date": "2026-12-10",
-        "assessed_on": "2026-12-10",
+        "assessed_on": "2026-12-11",
         "new_milestone_verified": false,
         "newsletter_ready": false,
         "editorial_review": "required; evidence tags do not verify project identity, stage or a new milestone"
@@ -1438,7 +1304,7 @@
       "publication_date_provenance": "primary_article_publication_sidebar",
       "project_learning_eligible": false,
       "is_open_opportunity": false,
-      "is_new": true,
+      "is_new": false,
       "sector_tags": [],
       "sector_eligibility": {
         "iceland_project_evidence": true,
@@ -1447,7 +1313,7 @@
         "eligibility_reason": "no_material_sector_evidence",
         "current_dated_signal": false,
         "source_date": "2026-12-09",
-        "assessed_on": "2026-12-10",
+        "assessed_on": "2026-12-11",
         "new_milestone_verified": false,
         "newsletter_ready": false,
         "editorial_review": "required; evidence tags do not verify project identity, stage or a new milestone"
@@ -1464,7 +1330,7 @@
       "url": "https://www.visir.is/g/20262974918d/thurfi-ad-horfast-i-augu-vid-breyttar-forsendur",
       "outlet": "visir.is / Viðskipti",
       "source": "visir-vidskipti",
-      "is_new": true,
+      "is_new": false,
       "sector_tags": [],
       "sector_eligibility": {
         "iceland_project_evidence": false,
@@ -1473,7 +1339,33 @@
         "eligibility_reason": "no_material_sector_evidence",
         "current_dated_signal": false,
         "source_date": "2026-12-09",
-        "assessed_on": "2026-12-10",
+        "assessed_on": "2026-12-11",
+        "new_milestone_verified": false,
+        "newsletter_ready": false,
+        "editorial_review": "required; evidence tags do not verify project identity, stage or a new milestone"
+      }
+    },
+    {
+      "id": "news:vf:hafnarrad-vill-dypka-innsiglingu-sandgerdishafnar-a-undan-framkvaemdum-vid-sudur",
+      "lane": "news",
+      "category": "project",
+      "title": "Hafnarráð vill dýpka innsiglingu Sandgerðishafnar á undan framkvæmdum við Suðurbryggju",
+      "entity": "Víkurfréttir",
+      "date": "2026-12-09",
+      "summary": "Hafnarráð vill dýpka innsiglingu Sandgerðishafnar á undan framkvæmdum við Suðurbryggju",
+      "url": "https://www.vf.is/frettir/hafnarrad-vill-dypka-innsiglingu-sandgerdishafnar-a-undan-framkvaemdum-vid-sudurbryggju",
+      "outlet": "Víkurfréttir",
+      "source": "vf",
+      "is_new": false,
+      "sector_tags": [],
+      "sector_eligibility": {
+        "iceland_project_evidence": false,
+        "facility_relevance": false,
+        "project_eligible": false,
+        "eligibility_reason": "no_material_sector_evidence",
+        "current_dated_signal": false,
+        "source_date": "2026-12-09",
+        "assessed_on": "2026-12-11",
         "new_milestone_verified": false,
         "newsletter_ready": false,
         "editorial_review": "required; evidence tags do not verify project identity, stage or a new milestone"
@@ -1490,7 +1382,7 @@
       "url": "https://www.vb.is/frettir/vanskil-byggingarfyrirtaekja-fjorfaldast-a-einu-ari/",
       "outlet": "vb.is",
       "source": "vb",
-      "is_new": true,
+      "is_new": false,
       "sector_tags": [],
       "sector_eligibility": {
         "iceland_project_evidence": false,
@@ -1499,7 +1391,7 @@
         "eligibility_reason": "no_material_sector_evidence",
         "current_dated_signal": false,
         "source_date": "2026-12-09",
-        "assessed_on": "2026-12-10",
+        "assessed_on": "2026-12-11",
         "new_milestone_verified": false,
         "newsletter_ready": false,
         "editorial_review": "required; evidence tags do not verify project identity, stage or a new milestone"
@@ -1516,7 +1408,7 @@
       "url": "https://www.vb.is/frettir/kaldvik-laekkad-um-64-fra-thvi-hlutafjaraukning-var-bodud/",
       "outlet": "vb.is",
       "source": "vb",
-      "is_new": true,
+      "is_new": false,
       "sector_tags": [],
       "sector_eligibility": {
         "iceland_project_evidence": false,
@@ -1525,7 +1417,7 @@
         "eligibility_reason": "no_material_sector_evidence",
         "current_dated_signal": false,
         "source_date": "2026-12-09",
-        "assessed_on": "2026-12-10",
+        "assessed_on": "2026-12-11",
         "new_milestone_verified": false,
         "newsletter_ready": false,
         "editorial_review": "required; evidence tags do not verify project identity, stage or a new milestone"
@@ -1542,7 +1434,7 @@
       "url": "https://www.vb.is/frettir/bjarni-og-jakob-ordadir-vid-forstjorastoduna-hja-landsvirkjun/",
       "outlet": "vb.is",
       "source": "vb",
-      "is_new": true,
+      "is_new": false,
       "sector_tags": [],
       "sector_eligibility": {
         "iceland_project_evidence": false,
@@ -1551,7 +1443,7 @@
         "eligibility_reason": "no_material_sector_evidence",
         "current_dated_signal": false,
         "source_date": "2026-12-09",
-        "assessed_on": "2026-12-10",
+        "assessed_on": "2026-12-11",
         "new_milestone_verified": false,
         "newsletter_ready": false,
         "editorial_review": "required; evidence tags do not verify project identity, stage or a new milestone"
@@ -1568,7 +1460,7 @@
       "url": "https://www.mbl.is/200milur/frettir/2026/12/09/laxey_tryggir_ser_36_3_milljarda_krona/",
       "outlet": "mbl.is / 200 mílur",
       "source": "mbl-200milur",
-      "is_new": true,
+      "is_new": false,
       "evidence_kind": "public_rss_headline",
       "publication_date_provenance": "rss_pubDate",
       "detail_fetched": false,
@@ -1583,7 +1475,7 @@
         "eligibility_reason": "eligible_project_context",
         "current_dated_signal": true,
         "source_date": "2026-12-09",
-        "assessed_on": "2026-12-10",
+        "assessed_on": "2026-12-11",
         "new_milestone_verified": false,
         "newsletter_ready": false,
         "editorial_review": "required; evidence tags do not verify project identity, stage or a new milestone"
@@ -1607,7 +1499,7 @@
       "publication_date_provenance": "own_article_header_time",
       "discovery_url": "https://www.landsnet.is/",
       "detail_fetched": true,
-      "is_new": true,
+      "is_new": false,
       "sector_tags": [],
       "sector_eligibility": {
         "iceland_project_evidence": false,
@@ -1616,7 +1508,7 @@
         "eligibility_reason": "no_material_sector_evidence",
         "current_dated_signal": false,
         "source_date": "2026-12-09",
-        "assessed_on": "2026-12-10",
+        "assessed_on": "2026-12-11",
         "new_milestone_verified": false,
         "newsletter_ready": false,
         "editorial_review": "required; evidence tags do not verify project identity, stage or a new milestone"
@@ -1633,7 +1525,7 @@
       "url": "https://heimildin.is/q6mph/frost-a-fasteignamarkadi-eykur-ahaettu-bankanna/",
       "outlet": "heimildin.is",
       "source": "heimildin",
-      "is_new": true,
+      "is_new": false,
       "sector_tags": [],
       "sector_eligibility": {
         "iceland_project_evidence": false,
@@ -1642,7 +1534,7 @@
         "eligibility_reason": "no_material_sector_evidence",
         "current_dated_signal": false,
         "source_date": "2026-12-09",
-        "assessed_on": "2026-12-10",
+        "assessed_on": "2026-12-11",
         "new_milestone_verified": false,
         "newsletter_ready": false,
         "editorial_review": "required; evidence tags do not verify project identity, stage or a new milestone"
@@ -1659,7 +1551,7 @@
       "url": "https://fiskifrettir.vb.is/tuttugu-milljonir-i-sokkinn-bat-i-grindavik/",
       "outlet": "Fiskifréttir",
       "source": "fiskifrettir",
-      "is_new": true,
+      "is_new": false,
       "sector_tags": [],
       "sector_eligibility": {
         "iceland_project_evidence": true,
@@ -1668,7 +1560,7 @@
         "eligibility_reason": "no_material_sector_evidence",
         "current_dated_signal": false,
         "source_date": "2026-12-09",
-        "assessed_on": "2026-12-10",
+        "assessed_on": "2026-12-11",
         "new_milestone_verified": false,
         "newsletter_ready": false,
         "editorial_review": "required; evidence tags do not verify project identity, stage or a new milestone"
@@ -1685,7 +1577,7 @@
       "url": "https://fiskifrettir.vb.is/strandveidileyfi-verdi-bundin-vid-einstakling/",
       "outlet": "Fiskifréttir",
       "source": "fiskifrettir",
-      "is_new": true,
+      "is_new": false,
       "sector_tags": [],
       "sector_eligibility": {
         "iceland_project_evidence": false,
@@ -1694,7 +1586,7 @@
         "eligibility_reason": "no_material_sector_evidence",
         "current_dated_signal": false,
         "source_date": "2026-12-09",
-        "assessed_on": "2026-12-10",
+        "assessed_on": "2026-12-11",
         "new_milestone_verified": false,
         "newsletter_ready": false,
         "editorial_review": "required; evidence tags do not verify project identity, stage or a new milestone"
@@ -1711,7 +1603,7 @@
       "url": "https://fiskifrettir.vb.is/lelegt-sumar-en-gott-haust-i-graludunni/",
       "outlet": "Fiskifréttir",
       "source": "fiskifrettir",
-      "is_new": true,
+      "is_new": false,
       "sector_tags": [],
       "sector_eligibility": {
         "iceland_project_evidence": false,
@@ -1720,7 +1612,7 @@
         "eligibility_reason": "no_material_sector_evidence",
         "current_dated_signal": false,
         "source_date": "2026-12-09",
-        "assessed_on": "2026-12-10",
+        "assessed_on": "2026-12-11",
         "new_milestone_verified": false,
         "newsletter_ready": false,
         "editorial_review": "required; evidence tags do not verify project identity, stage or a new milestone"
@@ -1737,7 +1629,7 @@
       "url": "https://fiskifrettir.vb.is/enginn-hafi-verid-utilokadur-hja-hafro/",
       "outlet": "Fiskifréttir",
       "source": "fiskifrettir",
-      "is_new": true,
+      "is_new": false,
       "sector_tags": [],
       "sector_eligibility": {
         "iceland_project_evidence": false,
@@ -1746,7 +1638,7 @@
         "eligibility_reason": "no_material_sector_evidence",
         "current_dated_signal": false,
         "source_date": "2026-12-09",
-        "assessed_on": "2026-12-10",
+        "assessed_on": "2026-12-11",
         "new_milestone_verified": false,
         "newsletter_ready": false,
         "editorial_review": "required; evidence tags do not verify project identity, stage or a new milestone"
@@ -1763,7 +1655,7 @@
       "url": "https://byggingar.is/gelp-diving-ehf-laegstbjodandi-i-hafnarframkvaemdir-vid-gjabakka-i-vestmannaeyjum",
       "outlet": "byggingar.is / niðurstöður útboða",
       "source": "byggingar-utbod",
-      "is_new": true,
+      "is_new": false,
       "evidence_kind": "secondary_trade_press_own_article",
       "publication_date_provenance": "own_article_published_time",
       "detail_fetched": true,
@@ -1776,7 +1668,7 @@
         "eligibility_reason": "no_material_sector_evidence",
         "current_dated_signal": false,
         "source_date": "2026-12-09",
-        "assessed_on": "2026-12-10",
+        "assessed_on": "2026-12-11",
         "new_milestone_verified": false,
         "newsletter_ready": false,
         "editorial_review": "required; evidence tags do not verify project identity, stage or a new milestone"
@@ -1808,7 +1700,7 @@
         "eligibility_reason": "no_material_sector_evidence",
         "current_dated_signal": false,
         "source_date": "2026-12-08",
-        "assessed_on": "2026-12-10",
+        "assessed_on": "2026-12-11",
         "new_milestone_verified": false,
         "newsletter_ready": false,
         "editorial_review": "required; evidence tags do not verify project identity, stage or a new milestone"
@@ -1834,7 +1726,7 @@
         "eligibility_reason": "no_material_sector_evidence",
         "current_dated_signal": false,
         "source_date": "2026-12-08",
-        "assessed_on": "2026-12-10",
+        "assessed_on": "2026-12-11",
         "new_milestone_verified": false,
         "newsletter_ready": false,
         "editorial_review": "required; evidence tags do not verify project identity, stage or a new milestone"
@@ -1863,7 +1755,7 @@
         "eligibility_reason": "no_material_sector_evidence",
         "current_dated_signal": false,
         "source_date": "2026-12-08",
-        "assessed_on": "2026-12-10",
+        "assessed_on": "2026-12-11",
         "new_milestone_verified": false,
         "newsletter_ready": false,
         "editorial_review": "required; evidence tags do not verify project identity, stage or a new milestone"
@@ -1889,7 +1781,7 @@
         "eligibility_reason": "no_material_sector_evidence",
         "current_dated_signal": false,
         "source_date": "2026-12-08",
-        "assessed_on": "2026-12-10",
+        "assessed_on": "2026-12-11",
         "new_milestone_verified": false,
         "newsletter_ready": false,
         "editorial_review": "required; evidence tags do not verify project identity, stage or a new milestone"
@@ -1921,7 +1813,7 @@
         "eligibility_reason": "no_material_sector_evidence",
         "current_dated_signal": false,
         "source_date": "2026-12-08",
-        "assessed_on": "2026-12-10",
+        "assessed_on": "2026-12-11",
         "new_milestone_verified": false,
         "newsletter_ready": false,
         "editorial_review": "required; evidence tags do not verify project identity, stage or a new milestone"
@@ -1953,7 +1845,7 @@
         "eligibility_reason": "iceland_project_not_verified",
         "current_dated_signal": false,
         "source_date": "2026-12-08",
-        "assessed_on": "2026-12-10",
+        "assessed_on": "2026-12-11",
         "new_milestone_verified": false,
         "newsletter_ready": false,
         "editorial_review": "required; evidence tags do not verify project identity, stage or a new milestone"
@@ -1987,7 +1879,7 @@
         "eligibility_reason": "no_material_sector_evidence",
         "current_dated_signal": false,
         "source_date": "2026-12-07",
-        "assessed_on": "2026-12-10",
+        "assessed_on": "2026-12-11",
         "new_milestone_verified": false,
         "newsletter_ready": false,
         "editorial_review": "required; evidence tags do not verify project identity, stage or a new milestone"
@@ -2019,7 +1911,7 @@
         "eligibility_reason": "eligible_project_context",
         "current_dated_signal": true,
         "source_date": "2026-12-07",
-        "assessed_on": "2026-12-10",
+        "assessed_on": "2026-12-11",
         "new_milestone_verified": false,
         "newsletter_ready": false,
         "editorial_review": "required; evidence tags do not verify project identity, stage or a new milestone"
@@ -2048,7 +1940,7 @@
         "eligibility_reason": "no_material_sector_evidence",
         "current_dated_signal": false,
         "source_date": "2026-12-05",
-        "assessed_on": "2026-12-10",
+        "assessed_on": "2026-12-11",
         "new_milestone_verified": false,
         "newsletter_ready": false,
         "editorial_review": "required; evidence tags do not verify project identity, stage or a new milestone"
@@ -2078,7 +1970,7 @@
         "eligibility_reason": "no_material_sector_evidence",
         "current_dated_signal": false,
         "source_date": "2026-12-05",
-        "assessed_on": "2026-12-10",
+        "assessed_on": "2026-12-11",
         "new_milestone_verified": false,
         "newsletter_ready": false,
         "editorial_review": "required; evidence tags do not verify project identity, stage or a new milestone"
@@ -2108,7 +2000,7 @@
         "eligibility_reason": "no_material_sector_evidence",
         "current_dated_signal": false,
         "source_date": "2026-12-04",
-        "assessed_on": "2026-12-10",
+        "assessed_on": "2026-12-11",
         "new_milestone_verified": false,
         "newsletter_ready": false,
         "editorial_review": "required; evidence tags do not verify project identity, stage or a new milestone"
@@ -2138,7 +2030,7 @@
         "eligibility_reason": "no_material_sector_evidence",
         "current_dated_signal": false,
         "source_date": "2026-12-04",
-        "assessed_on": "2026-12-10",
+        "assessed_on": "2026-12-11",
         "new_milestone_verified": false,
         "newsletter_ready": false,
         "editorial_review": "required; evidence tags do not verify project identity, stage or a new milestone"
@@ -2168,7 +2060,7 @@
         "eligibility_reason": "no_material_sector_evidence",
         "current_dated_signal": false,
         "source_date": "2026-12-04",
-        "assessed_on": "2026-12-10",
+        "assessed_on": "2026-12-11",
         "new_milestone_verified": false,
         "newsletter_ready": false,
         "editorial_review": "required; evidence tags do not verify project identity, stage or a new milestone"
@@ -2198,7 +2090,7 @@
         "eligibility_reason": "no_material_sector_evidence",
         "current_dated_signal": false,
         "source_date": "2026-12-04",
-        "assessed_on": "2026-12-10",
+        "assessed_on": "2026-12-11",
         "new_milestone_verified": false,
         "newsletter_ready": false,
         "editorial_review": "required; evidence tags do not verify project identity, stage or a new milestone"
@@ -2224,7 +2116,33 @@
         "eligibility_reason": "no_material_sector_evidence",
         "current_dated_signal": false,
         "source_date": "2026-12-03",
-        "assessed_on": "2026-12-10",
+        "assessed_on": "2026-12-11",
+        "new_milestone_verified": false,
+        "newsletter_ready": false,
+        "editorial_review": "required; evidence tags do not verify project identity, stage or a new milestone"
+      }
+    },
+    {
+      "id": "news:vf:flyta-framkvaemdum-vid-duushus",
+      "lane": "news",
+      "category": "project",
+      "title": "Flýta framkvæmdum við Duushús",
+      "entity": "Víkurfréttir",
+      "date": "2026-12-03",
+      "summary": "Flýta framkvæmdum við Duushús",
+      "url": "https://www.vf.is/frettir/flyta-framkvaemdum-vid-duushus",
+      "outlet": "Víkurfréttir",
+      "source": "vf",
+      "is_new": false,
+      "sector_tags": [],
+      "sector_eligibility": {
+        "iceland_project_evidence": false,
+        "facility_relevance": false,
+        "project_eligible": false,
+        "eligibility_reason": "no_material_sector_evidence",
+        "current_dated_signal": false,
+        "source_date": "2026-12-03",
+        "assessed_on": "2026-12-11",
         "new_milestone_verified": false,
         "newsletter_ready": false,
         "editorial_review": "required; evidence tags do not verify project identity, stage or a new milestone"
@@ -2253,7 +2171,7 @@
         "eligibility_reason": "iceland_project_not_verified",
         "current_dated_signal": false,
         "source_date": "2026-12-03",
-        "assessed_on": "2026-12-10",
+        "assessed_on": "2026-12-11",
         "new_milestone_verified": false,
         "newsletter_ready": false,
         "editorial_review": "required; evidence tags do not verify project identity, stage or a new milestone"
@@ -2283,7 +2201,7 @@
         "eligibility_reason": "no_material_sector_evidence",
         "current_dated_signal": false,
         "source_date": "2026-12-02",
-        "assessed_on": "2026-12-10",
+        "assessed_on": "2026-12-11",
         "new_milestone_verified": false,
         "newsletter_ready": false,
         "editorial_review": "required; evidence tags do not verify project identity, stage or a new milestone"
@@ -2315,7 +2233,7 @@
         "eligibility_reason": "no_material_sector_evidence",
         "current_dated_signal": false,
         "source_date": "2026-12-02",
-        "assessed_on": "2026-12-10",
+        "assessed_on": "2026-12-11",
         "new_milestone_verified": false,
         "newsletter_ready": false,
         "editorial_review": "required; evidence tags do not verify project identity, stage or a new milestone"
@@ -2345,7 +2263,7 @@
         "eligibility_reason": "no_material_sector_evidence",
         "current_dated_signal": false,
         "source_date": "2026-12-02",
-        "assessed_on": "2026-12-10",
+        "assessed_on": "2026-12-11",
         "new_milestone_verified": false,
         "newsletter_ready": false,
         "editorial_review": "required; evidence tags do not verify project identity, stage or a new milestone"
@@ -2375,7 +2293,7 @@
         "eligibility_reason": "no_material_sector_evidence",
         "current_dated_signal": false,
         "source_date": "2026-12-02",
-        "assessed_on": "2026-12-10",
+        "assessed_on": "2026-12-11",
         "new_milestone_verified": false,
         "newsletter_ready": false,
         "editorial_review": "required; evidence tags do not verify project identity, stage or a new milestone"
@@ -2401,7 +2319,7 @@
         "eligibility_reason": "no_material_sector_evidence",
         "current_dated_signal": false,
         "source_date": "2026-12-02",
-        "assessed_on": "2026-12-10",
+        "assessed_on": "2026-12-11",
         "new_milestone_verified": false,
         "newsletter_ready": false,
         "editorial_review": "required; evidence tags do not verify project identity, stage or a new milestone"
@@ -2427,7 +2345,7 @@
         "eligibility_reason": "no_material_sector_evidence",
         "current_dated_signal": false,
         "source_date": "2026-12-02",
-        "assessed_on": "2026-12-10",
+        "assessed_on": "2026-12-11",
         "new_milestone_verified": false,
         "newsletter_ready": false,
         "editorial_review": "required; evidence tags do not verify project identity, stage or a new milestone"
@@ -2453,7 +2371,7 @@
         "eligibility_reason": "no_material_sector_evidence",
         "current_dated_signal": false,
         "source_date": "2026-12-01",
-        "assessed_on": "2026-12-10",
+        "assessed_on": "2026-12-11",
         "new_milestone_verified": false,
         "newsletter_ready": false,
         "editorial_review": "required; evidence tags do not verify project identity, stage or a new milestone"
@@ -2479,7 +2397,7 @@
         "eligibility_reason": "no_material_sector_evidence",
         "current_dated_signal": false,
         "source_date": "2026-12-01",
-        "assessed_on": "2026-12-10",
+        "assessed_on": "2026-12-11",
         "new_milestone_verified": false,
         "newsletter_ready": false,
         "editorial_review": "required; evidence tags do not verify project identity, stage or a new milestone"
@@ -2505,7 +2423,7 @@
         "eligibility_reason": "no_material_sector_evidence",
         "current_dated_signal": false,
         "source_date": "2026-11-30",
-        "assessed_on": "2026-12-10",
+        "assessed_on": "2026-12-11",
         "new_milestone_verified": false,
         "newsletter_ready": false,
         "editorial_review": "required; evidence tags do not verify project identity, stage or a new milestone"
@@ -2531,7 +2449,7 @@
         "eligibility_reason": "no_material_sector_evidence",
         "current_dated_signal": false,
         "source_date": "2026-11-30",
-        "assessed_on": "2026-12-10",
+        "assessed_on": "2026-12-11",
         "new_milestone_verified": false,
         "newsletter_ready": false,
         "editorial_review": "required; evidence tags do not verify project identity, stage or a new milestone"
@@ -2557,7 +2475,7 @@
         "eligibility_reason": "no_material_sector_evidence",
         "current_dated_signal": false,
         "source_date": "2026-11-30",
-        "assessed_on": "2026-12-10",
+        "assessed_on": "2026-12-11",
         "new_milestone_verified": false,
         "newsletter_ready": false,
         "editorial_review": "required; evidence tags do not verify project identity, stage or a new milestone"
@@ -2587,7 +2505,7 @@
         "eligibility_reason": "no_material_sector_evidence",
         "current_dated_signal": false,
         "source_date": "2026-11-30",
-        "assessed_on": "2026-12-10",
+        "assessed_on": "2026-12-11",
         "new_milestone_verified": false,
         "newsletter_ready": false,
         "editorial_review": "required; evidence tags do not verify project identity, stage or a new milestone"
@@ -2613,7 +2531,7 @@
         "eligibility_reason": "no_material_sector_evidence",
         "current_dated_signal": false,
         "source_date": "2026-11-30",
-        "assessed_on": "2026-12-10",
+        "assessed_on": "2026-12-11",
         "new_milestone_verified": false,
         "newsletter_ready": false,
         "editorial_review": "required; evidence tags do not verify project identity, stage or a new milestone"
@@ -2642,7 +2560,7 @@
         "eligibility_reason": "iceland_project_not_verified",
         "current_dated_signal": false,
         "source_date": "2026-11-30",
-        "assessed_on": "2026-12-10",
+        "assessed_on": "2026-12-11",
         "new_milestone_verified": false,
         "newsletter_ready": false,
         "editorial_review": "required; evidence tags do not verify project identity, stage or a new milestone"
@@ -2671,7 +2589,7 @@
         "eligibility_reason": "no_material_sector_evidence",
         "current_dated_signal": false,
         "source_date": "2026-11-28",
-        "assessed_on": "2026-12-10",
+        "assessed_on": "2026-12-11",
         "new_milestone_verified": false,
         "newsletter_ready": false,
         "editorial_review": "required; evidence tags do not verify project identity, stage or a new milestone"
@@ -2697,7 +2615,7 @@
         "eligibility_reason": "no_material_sector_evidence",
         "current_dated_signal": false,
         "source_date": "2026-11-28",
-        "assessed_on": "2026-12-10",
+        "assessed_on": "2026-12-11",
         "new_milestone_verified": false,
         "newsletter_ready": false,
         "editorial_review": "required; evidence tags do not verify project identity, stage or a new milestone"
@@ -2727,7 +2645,7 @@
         "eligibility_reason": "no_material_sector_evidence",
         "current_dated_signal": false,
         "source_date": "2026-11-28",
-        "assessed_on": "2026-12-10",
+        "assessed_on": "2026-12-11",
         "new_milestone_verified": false,
         "newsletter_ready": false,
         "editorial_review": "required; evidence tags do not verify project identity, stage or a new milestone"
@@ -2753,7 +2671,7 @@
         "eligibility_reason": "no_material_sector_evidence",
         "current_dated_signal": false,
         "source_date": "2026-11-28",
-        "assessed_on": "2026-12-10",
+        "assessed_on": "2026-12-11",
         "new_milestone_verified": false,
         "newsletter_ready": false,
         "editorial_review": "required; evidence tags do not verify project identity, stage or a new milestone"
@@ -2779,7 +2697,7 @@
         "eligibility_reason": "no_material_sector_evidence",
         "current_dated_signal": false,
         "source_date": "2026-11-27",
-        "assessed_on": "2026-12-10",
+        "assessed_on": "2026-12-11",
         "new_milestone_verified": false,
         "newsletter_ready": false,
         "editorial_review": "required; evidence tags do not verify project identity, stage or a new milestone"
@@ -2805,7 +2723,7 @@
         "eligibility_reason": "no_material_sector_evidence",
         "current_dated_signal": false,
         "source_date": "2026-11-27",
-        "assessed_on": "2026-12-10",
+        "assessed_on": "2026-12-11",
         "new_milestone_verified": false,
         "newsletter_ready": false,
         "editorial_review": "required; evidence tags do not verify project identity, stage or a new milestone"
@@ -2831,7 +2749,7 @@
         "eligibility_reason": "no_material_sector_evidence",
         "current_dated_signal": false,
         "source_date": "2026-11-27",
-        "assessed_on": "2026-12-10",
+        "assessed_on": "2026-12-11",
         "new_milestone_verified": false,
         "newsletter_ready": false,
         "editorial_review": "required; evidence tags do not verify project identity, stage or a new milestone"
@@ -2860,7 +2778,7 @@
         "eligibility_reason": "no_material_sector_evidence",
         "current_dated_signal": false,
         "source_date": "2026-11-26",
-        "assessed_on": "2026-12-10",
+        "assessed_on": "2026-12-11",
         "new_milestone_verified": false,
         "newsletter_ready": false,
         "editorial_review": "required; evidence tags do not verify project identity, stage or a new milestone"
@@ -2886,7 +2804,7 @@
         "eligibility_reason": "no_material_sector_evidence",
         "current_dated_signal": false,
         "source_date": "2026-11-26",
-        "assessed_on": "2026-12-10",
+        "assessed_on": "2026-12-11",
         "new_milestone_verified": false,
         "newsletter_ready": false,
         "editorial_review": "required; evidence tags do not verify project identity, stage or a new milestone"
@@ -2912,7 +2830,7 @@
         "eligibility_reason": "no_material_sector_evidence",
         "current_dated_signal": false,
         "source_date": "2026-11-26",
-        "assessed_on": "2026-12-10",
+        "assessed_on": "2026-12-11",
         "new_milestone_verified": false,
         "newsletter_ready": false,
         "editorial_review": "required; evidence tags do not verify project identity, stage or a new milestone"
@@ -2938,7 +2856,7 @@
         "eligibility_reason": "no_material_sector_evidence",
         "current_dated_signal": false,
         "source_date": "2026-11-25",
-        "assessed_on": "2026-12-10",
+        "assessed_on": "2026-12-11",
         "new_milestone_verified": false,
         "newsletter_ready": false,
         "editorial_review": "required; evidence tags do not verify project identity, stage or a new milestone"
@@ -2964,7 +2882,7 @@
         "eligibility_reason": "no_material_sector_evidence",
         "current_dated_signal": false,
         "source_date": "2026-11-24",
-        "assessed_on": "2026-12-10",
+        "assessed_on": "2026-12-11",
         "new_milestone_verified": false,
         "newsletter_ready": false,
         "editorial_review": "required; evidence tags do not verify project identity, stage or a new milestone"
@@ -2990,7 +2908,7 @@
         "eligibility_reason": "no_material_sector_evidence",
         "current_dated_signal": false,
         "source_date": "2026-11-24",
-        "assessed_on": "2026-12-10",
+        "assessed_on": "2026-12-11",
         "new_milestone_verified": false,
         "newsletter_ready": false,
         "editorial_review": "required; evidence tags do not verify project identity, stage or a new milestone"
@@ -3016,7 +2934,7 @@
         "eligibility_reason": "no_material_sector_evidence",
         "current_dated_signal": false,
         "source_date": "2026-11-24",
-        "assessed_on": "2026-12-10",
+        "assessed_on": "2026-12-11",
         "new_milestone_verified": false,
         "newsletter_ready": false,
         "editorial_review": "required; evidence tags do not verify project identity, stage or a new milestone"
@@ -3045,7 +2963,7 @@
         "eligibility_reason": "iceland_project_not_verified",
         "current_dated_signal": false,
         "source_date": "2026-11-23",
-        "assessed_on": "2026-12-10",
+        "assessed_on": "2026-12-11",
         "new_milestone_verified": false,
         "newsletter_ready": false,
         "editorial_review": "required; evidence tags do not verify project identity, stage or a new milestone"
@@ -3071,7 +2989,7 @@
         "eligibility_reason": "no_material_sector_evidence",
         "current_dated_signal": false,
         "source_date": "2026-11-23",
-        "assessed_on": "2026-12-10",
+        "assessed_on": "2026-12-11",
         "new_milestone_verified": false,
         "newsletter_ready": false,
         "editorial_review": "required; evidence tags do not verify project identity, stage or a new milestone"
@@ -3097,7 +3015,7 @@
         "eligibility_reason": "no_material_sector_evidence",
         "current_dated_signal": false,
         "source_date": "2026-11-22",
-        "assessed_on": "2026-12-10",
+        "assessed_on": "2026-12-11",
         "new_milestone_verified": false,
         "newsletter_ready": false,
         "editorial_review": "required; evidence tags do not verify project identity, stage or a new milestone"
@@ -3123,7 +3041,7 @@
         "eligibility_reason": "no_material_sector_evidence",
         "current_dated_signal": false,
         "source_date": "2026-11-20",
-        "assessed_on": "2026-12-10",
+        "assessed_on": "2026-12-11",
         "new_milestone_verified": false,
         "newsletter_ready": false,
         "editorial_review": "required; evidence tags do not verify project identity, stage or a new milestone"
@@ -3156,7 +3074,7 @@
         "eligibility_reason": "eligible_project_context",
         "current_dated_signal": false,
         "source_date": "2026-11-20",
-        "assessed_on": "2026-12-10",
+        "assessed_on": "2026-12-11",
         "new_milestone_verified": false,
         "newsletter_ready": false,
         "editorial_review": "required; evidence tags do not verify project identity, stage or a new milestone"
@@ -3186,7 +3104,7 @@
         "eligibility_reason": "no_material_sector_evidence",
         "current_dated_signal": false,
         "source_date": "2026-11-20",
-        "assessed_on": "2026-12-10",
+        "assessed_on": "2026-12-11",
         "new_milestone_verified": false,
         "newsletter_ready": false,
         "editorial_review": "required; evidence tags do not verify project identity, stage or a new milestone"
@@ -3212,7 +3130,7 @@
         "eligibility_reason": "no_material_sector_evidence",
         "current_dated_signal": false,
         "source_date": "2026-11-19",
-        "assessed_on": "2026-12-10",
+        "assessed_on": "2026-12-11",
         "new_milestone_verified": false,
         "newsletter_ready": false,
         "editorial_review": "required; evidence tags do not verify project identity, stage or a new milestone"
@@ -3245,7 +3163,7 @@
         "eligibility_reason": "eligible_project_context",
         "current_dated_signal": false,
         "source_date": "2026-11-19",
-        "assessed_on": "2026-12-10",
+        "assessed_on": "2026-12-11",
         "new_milestone_verified": false,
         "newsletter_ready": false,
         "editorial_review": "required; evidence tags do not verify project identity, stage or a new milestone"
@@ -3275,7 +3193,7 @@
         "eligibility_reason": "no_material_sector_evidence",
         "current_dated_signal": false,
         "source_date": "2026-11-19",
-        "assessed_on": "2026-12-10",
+        "assessed_on": "2026-12-11",
         "new_milestone_verified": false,
         "newsletter_ready": false,
         "editorial_review": "required; evidence tags do not verify project identity, stage or a new milestone"
@@ -3305,7 +3223,7 @@
         "eligibility_reason": "no_material_sector_evidence",
         "current_dated_signal": false,
         "source_date": "2026-11-19",
-        "assessed_on": "2026-12-10",
+        "assessed_on": "2026-12-11",
         "new_milestone_verified": false,
         "newsletter_ready": false,
         "editorial_review": "required; evidence tags do not verify project identity, stage or a new milestone"
@@ -3337,7 +3255,7 @@
         "eligibility_reason": "no_material_sector_evidence",
         "current_dated_signal": false,
         "source_date": "2026-11-18",
-        "assessed_on": "2026-12-10",
+        "assessed_on": "2026-12-11",
         "new_milestone_verified": false,
         "newsletter_ready": false,
         "editorial_review": "required; evidence tags do not verify project identity, stage or a new milestone"
@@ -3368,7 +3286,7 @@
         "eligibility_reason": "no_material_sector_evidence",
         "current_dated_signal": false,
         "source_date": "2026-11-18",
-        "assessed_on": "2026-12-10",
+        "assessed_on": "2026-12-11",
         "new_milestone_verified": false,
         "newsletter_ready": false,
         "editorial_review": "required; evidence tags do not verify project identity, stage or a new milestone"
@@ -3394,7 +3312,7 @@
         "eligibility_reason": "no_material_sector_evidence",
         "current_dated_signal": false,
         "source_date": "2026-11-18",
-        "assessed_on": "2026-12-10",
+        "assessed_on": "2026-12-11",
         "new_milestone_verified": false,
         "newsletter_ready": false,
         "editorial_review": "required; evidence tags do not verify project identity, stage or a new milestone"
@@ -3420,7 +3338,7 @@
         "eligibility_reason": "no_material_sector_evidence",
         "current_dated_signal": false,
         "source_date": "2026-11-18",
-        "assessed_on": "2026-12-10",
+        "assessed_on": "2026-12-11",
         "new_milestone_verified": false,
         "newsletter_ready": false,
         "editorial_review": "required; evidence tags do not verify project identity, stage or a new milestone"
@@ -3446,7 +3364,7 @@
         "eligibility_reason": "no_material_sector_evidence",
         "current_dated_signal": false,
         "source_date": "2026-11-18",
-        "assessed_on": "2026-12-10",
+        "assessed_on": "2026-12-11",
         "new_milestone_verified": false,
         "newsletter_ready": false,
         "editorial_review": "required; evidence tags do not verify project identity, stage or a new milestone"
@@ -3475,7 +3393,7 @@
         "eligibility_reason": "eligible_project_context",
         "current_dated_signal": false,
         "source_date": "2026-11-17",
-        "assessed_on": "2026-12-10",
+        "assessed_on": "2026-12-11",
         "new_milestone_verified": false,
         "newsletter_ready": false,
         "editorial_review": "required; evidence tags do not verify project identity, stage or a new milestone"
@@ -3501,7 +3419,7 @@
         "eligibility_reason": "no_material_sector_evidence",
         "current_dated_signal": false,
         "source_date": "2026-11-17",
-        "assessed_on": "2026-12-10",
+        "assessed_on": "2026-12-11",
         "new_milestone_verified": false,
         "newsletter_ready": false,
         "editorial_review": "required; evidence tags do not verify project identity, stage or a new milestone"
@@ -3527,7 +3445,7 @@
         "eligibility_reason": "no_material_sector_evidence",
         "current_dated_signal": false,
         "source_date": "2026-11-17",
-        "assessed_on": "2026-12-10",
+        "assessed_on": "2026-12-11",
         "new_milestone_verified": false,
         "newsletter_ready": false,
         "editorial_review": "required; evidence tags do not verify project identity, stage or a new milestone"
@@ -3556,7 +3474,7 @@
         "eligibility_reason": "iceland_project_not_verified",
         "current_dated_signal": false,
         "source_date": "2026-11-17",
-        "assessed_on": "2026-12-10",
+        "assessed_on": "2026-12-11",
         "new_milestone_verified": false,
         "newsletter_ready": false,
         "editorial_review": "required; evidence tags do not verify project identity, stage or a new milestone"
@@ -3582,7 +3500,7 @@
         "eligibility_reason": "no_material_sector_evidence",
         "current_dated_signal": false,
         "source_date": "2026-11-17",
-        "assessed_on": "2026-12-10",
+        "assessed_on": "2026-12-11",
         "new_milestone_verified": false,
         "newsletter_ready": false,
         "editorial_review": "required; evidence tags do not verify project identity, stage or a new milestone"
@@ -3653,7 +3571,7 @@
         "eligibility_reason": "no_material_sector_evidence",
         "current_dated_signal": false,
         "source_date": "2026-11-13",
-        "assessed_on": "2026-12-10",
+        "assessed_on": "2026-12-11",
         "new_milestone_verified": false,
         "newsletter_ready": false,
         "editorial_review": "required; evidence tags do not verify project identity, stage or a new milestone"
@@ -3679,7 +3597,7 @@
         "eligibility_reason": "no_material_sector_evidence",
         "current_dated_signal": false,
         "source_date": "2026-11-12",
-        "assessed_on": "2026-12-10",
+        "assessed_on": "2026-12-11",
         "new_milestone_verified": false,
         "newsletter_ready": false,
         "editorial_review": "required; evidence tags do not verify project identity, stage or a new milestone"
@@ -3705,7 +3623,7 @@
         "eligibility_reason": "no_material_sector_evidence",
         "current_dated_signal": false,
         "source_date": "2026-11-12",
-        "assessed_on": "2026-12-10",
+        "assessed_on": "2026-12-11",
         "new_milestone_verified": false,
         "newsletter_ready": false,
         "editorial_review": "required; evidence tags do not verify project identity, stage or a new milestone"
@@ -3731,7 +3649,7 @@
         "eligibility_reason": "no_material_sector_evidence",
         "current_dated_signal": false,
         "source_date": "2026-11-12",
-        "assessed_on": "2026-12-10",
+        "assessed_on": "2026-12-11",
         "new_milestone_verified": false,
         "newsletter_ready": false,
         "editorial_review": "required; evidence tags do not verify project identity, stage or a new milestone"
@@ -3757,7 +3675,7 @@
         "eligibility_reason": "no_material_sector_evidence",
         "current_dated_signal": false,
         "source_date": "2026-11-11",
-        "assessed_on": "2026-12-10",
+        "assessed_on": "2026-12-11",
         "new_milestone_verified": false,
         "newsletter_ready": false,
         "editorial_review": "required; evidence tags do not verify project identity, stage or a new milestone"
@@ -3786,7 +3704,7 @@
         "eligibility_reason": "iceland_project_not_verified",
         "current_dated_signal": false,
         "source_date": "2026-11-11",
-        "assessed_on": "2026-12-10",
+        "assessed_on": "2026-12-11",
         "new_milestone_verified": false,
         "newsletter_ready": false,
         "editorial_review": "required; evidence tags do not verify project identity, stage or a new milestone"
@@ -3815,7 +3733,7 @@
         "eligibility_reason": "no_material_sector_evidence",
         "current_dated_signal": false,
         "source_date": "2026-11-11",
-        "assessed_on": "2026-12-10",
+        "assessed_on": "2026-12-11",
         "new_milestone_verified": false,
         "newsletter_ready": false,
         "editorial_review": "required; evidence tags do not verify project identity, stage or a new milestone"
@@ -3841,118 +3759,7 @@
         "eligibility_reason": "no_material_sector_evidence",
         "current_dated_signal": false,
         "source_date": "2026-11-11",
-        "assessed_on": "2026-12-10",
-        "new_milestone_verified": false,
-        "newsletter_ready": false,
-        "editorial_review": "required; evidence tags do not verify project identity, stage or a new milestone"
-      }
-    },
-    {
-      "id": "news:visir-vidskipti:framkvaemdastjorum-faekkar-hja-reitum",
-      "lane": "news",
-      "category": "project",
-      "title": "Fram­kvæmda­stjórum fækkar hjá Reitum",
-      "entity": "visir.is / Viðskipti",
-      "date": "2026-11-10",
-      "summary": "Framkvæmdastjórum hjá fasteignafélaginu Reitir fækkar eftir að Jón Kolbeinn Guðjónsson, framkvæmdastjóri framkvæmdasviðs, óskaði eftir því að láta af störfum. Tvö svið verða sameinuð vegna þessa.",
-      "url": "https://www.visir.is/g/20262961275d/framkvaemdastjorum-faekkar-hja-reitum",
-      "outlet": "visir.is / Viðskipti",
-      "source": "visir-vidskipti",
-      "is_new": false,
-      "sector_tags": [],
-      "sector_eligibility": {
-        "iceland_project_evidence": false,
-        "facility_relevance": false,
-        "project_eligible": false,
-        "eligibility_reason": "no_material_sector_evidence",
-        "current_dated_signal": false,
-        "source_date": "2026-11-10",
-        "assessed_on": "2026-12-10",
-        "new_milestone_verified": false,
-        "newsletter_ready": false,
-        "editorial_review": "required; evidence tags do not verify project identity, stage or a new milestone"
-      }
-    },
-    {
-      "id": "news:istak:umfangsmiklar-framkvmdir-fyrir-borealis-data-center-a-blonduosi",
-      "lane": "news",
-      "category": "istak",
-      "title": "Umfangsmiklar framkvæmdir fyrir Borealis Data Center á Blönduósi",
-      "entity": "ÍSTAK",
-      "date": "2026-11-10",
-      "summary": "Á Blönduósi er í mörg horn að líta þessa dagana. Ístak vinnur þar að umfangsmiklum uppbyggingarverkefnum fyrir Borealis Data Center og gegnir hlutverki stýriverktaka á svæðinu. Í því felst að halda utan um fjölmarga verktaka og faggreinar og tryggja góða samhæfingu allra sem að framkvæmdunum koma. Stærsta verkefnið er bygging nýs 7.600 m² gagnavers. Jarðvin...",
-      "url": "https://www.istak.is/umfangsmiklar-framkvmdir-fyrir-borealis-data-center-a-blonduosi",
-      "outlet": "ÍSTAK",
-      "source": "istak",
-      "is_new": false,
-      "sector_tags": [
-        "datacentres-infrastructure"
-      ],
-      "sector_evidence_role": "project_or_sector_context",
-      "sector_eligibility": {
-        "iceland_project_evidence": true,
-        "facility_relevance": true,
-        "project_eligible": true,
-        "eligibility_reason": "eligible_project_context",
-        "current_dated_signal": false,
-        "source_date": "2026-11-10",
-        "assessed_on": "2026-12-10",
-        "new_milestone_verified": false,
-        "newsletter_ready": false,
-        "editorial_review": "required; evidence tags do not verify project identity, stage or a new milestone"
-      }
-    },
-    {
-      "id": "news:istak:grunnskolinn-i-nuuk-skoli-arsins-2026",
-      "lane": "news",
-      "category": "istak",
-      "title": "Nuuk skóli - Skóli ársins 2026",
-      "entity": "ÍSTAK",
-      "date": "2026-11-10",
-      "summary": "Atuarfik Inussuk í Nuuk valinn skólabygging ársins 2026 í Danmörku. Við hjá Ístaki erum afar stolt að segja frá því að Atuarfik Inussuk nýr grunnskóli í Nuuk hlaut bæði verðlaun almennings og fagfólks í árlegri keppni Nohrcon um skólabyggingu ársins 2026. Skólinn er hannaður fyrir allt að 1.300 börn og er glæsilegt dæmi um hvernig bygging getur sameinað nám...",
-      "url": "https://www.istak.is/grunnskolinn-i-nuuk-skoli-arsins-2026",
-      "outlet": "ÍSTAK",
-      "source": "istak",
-      "is_new": false,
-      "sector_tags": [],
-      "sector_eligibility": {
-        "iceland_project_evidence": false,
-        "facility_relevance": false,
-        "project_eligible": false,
-        "eligibility_reason": "no_material_sector_evidence",
-        "current_dated_signal": false,
-        "source_date": "2026-11-10",
-        "assessed_on": "2026-12-10",
-        "new_milestone_verified": false,
-        "newsletter_ready": false,
-        "editorial_review": "required; evidence tags do not verify project identity, stage or a new milestone"
-      }
-    },
-    {
-      "id": "news:byggingar-contracts:rafal-ehf-med-laegsta-tilbod-i-vidhald-gatnalysingar-i-gardabae",
-      "lane": "news",
-      "category": "project",
-      "title": "Rafal ehf. með lægsta tilboð í viðhald gatnalýsingar í Garðabæ",
-      "entity": "byggingar.is / undirritun samninga",
-      "date": "2026-11-10",
-      "summary": "Bæjarráð Garðabæjar samþykkti á fundi sínum þriðjudaginn 10. nóvember að taka tilboði Rafals ehf. í þjónustu og viðhald gatnalýsingar í Garðabæ á árunum 2027–2030. Tilboð fyrirtækisins hljóðaði upp á 80,4 milljónir króna og var rúmum 40 milljónum króna, eða 33,25%, undir kostnaðaráætlun verkkaupa. Alls bárust sex tilboð í verkið og voru þau öll undir kostna...",
-      "url": "https://byggingar.is/rafal-ehf-med-laegsta-tilbod-i-vidhald-gatnalysingar-i-gardabae",
-      "outlet": "byggingar.is / undirritun samninga",
-      "source": "byggingar-contracts",
-      "is_new": false,
-      "evidence_kind": "secondary_trade_press_own_article",
-      "publication_date_provenance": "own_article_published_time",
-      "detail_fetched": true,
-      "project_learning_eligible": false,
-      "sector_tags": [],
-      "sector_eligibility": {
-        "iceland_project_evidence": false,
-        "facility_relevance": false,
-        "project_eligible": false,
-        "eligibility_reason": "no_material_sector_evidence",
-        "current_dated_signal": false,
-        "source_date": "2026-11-10",
-        "assessed_on": "2026-12-10",
+        "assessed_on": "2026-12-11",
         "new_milestone_verified": false,
         "newsletter_ready": false,
         "editorial_review": "required; evidence tags do not verify project identity, stage or a new milestone"
@@ -3987,7 +3794,7 @@
         "eligibility_reason": "undated_project_reference",
         "current_dated_signal": false,
         "source_date": null,
-        "assessed_on": "2026-12-10",
+        "assessed_on": "2026-12-11",
         "new_milestone_verified": false,
         "newsletter_ready": false,
         "editorial_review": "required; evidence tags do not verify project identity, stage or a new milestone"
@@ -4025,7 +3832,7 @@
         "eligibility_reason": "undated_project_reference",
         "current_dated_signal": false,
         "source_date": null,
-        "assessed_on": "2026-12-10",
+        "assessed_on": "2026-12-11",
         "new_milestone_verified": false,
         "newsletter_ready": false,
         "editorial_review": "required; evidence tags do not verify project identity, stage or a new milestone"
@@ -4063,7 +3870,7 @@
         "eligibility_reason": "undated_project_reference",
         "current_dated_signal": false,
         "source_date": null,
-        "assessed_on": "2026-12-10",
+        "assessed_on": "2026-12-11",
         "new_milestone_verified": false,
         "newsletter_ready": false,
         "editorial_review": "required; evidence tags do not verify project identity, stage or a new milestone"
@@ -4099,7 +3906,7 @@
         "eligibility_reason": "no_material_sector_evidence",
         "current_dated_signal": false,
         "source_date": null,
-        "assessed_on": "2026-12-10",
+        "assessed_on": "2026-12-11",
         "new_milestone_verified": false,
         "newsletter_ready": false,
         "editorial_review": "required; evidence tags do not verify project identity, stage or a new milestone"
