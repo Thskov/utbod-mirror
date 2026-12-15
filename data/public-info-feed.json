@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated": "2026-12-15T06:45:01Z",
+  "generated": "2026-12-15T13:23:40Z",
   "window": {
     "from": "2026-12-08",
     "to": "2026-12-15"
@@ -57,17 +57,17 @@
       ],
       "counts_by_sector": {
         "tourism-infrastructure": 16,
-        "aquaculture-fish-production": 9,
+        "aquaculture-fish-production": 10,
         "datacentres-infrastructure": 3
       },
       "counts_by_eligible_iceland_project_evidence": {
         "tourism-infrastructure": 2,
-        "aquaculture-fish-production": 5,
+        "aquaculture-fish-production": 6,
         "datacentres-infrastructure": 2
       },
       "counts_by_current_dated_signal": {
         "tourism-infrastructure": 0,
-        "aquaculture-fish-production": 4,
+        "aquaculture-fish-production": 5,
         "datacentres-infrastructure": 0
       },
       "count_meaning": "counts_by_sector inventories evidence; eligibility counts are records, never unique projects, verified stages or curated newsletter stories",
@@ -487,10 +487,6 @@
           "url": "https://www.landsnet.is/",
           "reason": "Bounded supported homepage flight links and four first-party article details; not complete news/archive/procurement coverage; legacy route limitations retained separately"
         },
-        "landsnet-homepage-budget": {
-          "url": "https://www.landsnet.is/",
-          "reason": "Incomplete: four-detail homepage supplement budget exhausted"
-        },
         "nordurthing-coverage": {
           "url": "https://www.nordurthing.is/is/frettir",
           "reason": "bounded first-party news; complete planning history unverified"
@@ -682,7 +678,7 @@
         "evidence_url": "https://skipulagsgatt.is/issues/4971",
         "seen_count": 1,
         "first_seen": "2026-12-15T06:45:01Z",
-        "last_seen": "2026-12-15T06:45:01Z",
+        "last_seen": "2026-12-15T13:23:40Z",
         "reason": "unknown entity found in generated public-info items",
         "status": "pending"
       },
@@ -706,7 +702,7 @@
         "evidence_url": "https://skipulagsgatt.is/issues/5733",
         "seen_count": 2,
         "first_seen": "2026-11-19T09:58:05Z",
-        "last_seen": "2026-12-15T06:45:01Z",
+        "last_seen": "2026-12-15T13:23:40Z",
         "reason": "repeated unknown entity found in generated public-info items",
         "status": "pending"
       },
@@ -718,7 +714,7 @@
         "evidence_url": "https://skipulagsgatt.is/issues/4319",
         "seen_count": 1,
         "first_seen": "2026-11-17T06:45:01Z",
-        "last_seen": "2026-12-15T06:45:01Z",
+        "last_seen": "2026-12-15T13:23:40Z",
         "reason": "unknown entity found in generated public-info items",
         "status": "pending"
       },
@@ -754,7 +750,7 @@
         "evidence_url": "https://www.esveit.is/eyjafjardarsveit/stjornsysla/skjol-og-utgefid-efni/fundargerdir/sveitarstjorn/3126",
         "seen_count": 8,
         "first_seen": "2026-11-19T09:58:05Z",
-        "last_seen": "2026-12-15T06:45:01Z",
+        "last_seen": "2026-12-15T13:23:40Z",
         "reason": "repeated unknown entity found in generated public-info items",
         "status": "pending"
       },
@@ -802,7 +798,7 @@
         "evidence_url": "https://www.geosalmo.com/news/geosalmo-environmental-assessment-confirmed",
         "seen_count": 4,
         "first_seen": "2026-11-13T06:45:01Z",
-        "last_seen": "2026-12-15T06:45:01Z",
+        "last_seen": "2026-12-15T13:23:40Z",
         "reason": "repeated unknown entity found in generated public-info items",
         "status": "pending"
       },
@@ -838,7 +834,7 @@
         "evidence_url": "https://www.landbasedaq.com/iceland-land-based-salmon-farming-laxey/laxey-secures-266m-in-financing-deals/2223091",
         "seen_count": 1,
         "first_seen": "2026-11-06T06:45:01Z",
-        "last_seen": "2026-12-15T06:45:01Z",
+        "last_seen": "2026-12-15T13:23:40Z",
         "reason": "unknown entity found in generated public-info items",
         "status": "pending"
       },
@@ -850,7 +846,7 @@
         "evidence_url": "https://www.laxey.is/laxey-tryggir-ser-allt-ad-266-milljonir-evra-til-uppbyggingar-og-reksturs",
         "seen_count": 1,
         "first_seen": "2026-12-09T06:45:01Z",
-        "last_seen": "2026-12-15T06:45:01Z",
+        "last_seen": "2026-12-15T13:23:40Z",
         "reason": "unknown entity found in generated public-info items",
         "status": "pending"
       },
@@ -874,7 +870,7 @@
         "evidence_url": "https://skipulagsgatt.is/issues/5655",
         "seen_count": 1,
         "first_seen": "2026-11-27T06:45:01Z",
-        "last_seen": "2026-12-15T06:45:01Z",
+        "last_seen": "2026-12-15T13:23:40Z",
         "reason": "repeated unknown entity found in generated public-info items",
         "status": "pending"
       },
@@ -898,7 +894,7 @@
         "evidence_url": "https://skipulagsgatt.is/issues/5751",
         "seen_count": 1,
         "first_seen": "2026-12-09T06:45:01Z",
-        "last_seen": "2026-12-15T06:45:01Z",
+        "last_seen": "2026-12-15T13:23:40Z",
         "reason": "unknown entity found in generated public-info items",
         "status": "pending"
       },
@@ -910,7 +906,7 @@
         "evidence_url": "https://uos.is/opinber-birting/tillaga-ad-breytingu-a-starfsleyfi-als-alvinnslu-ehf",
         "seen_count": 1,
         "first_seen": "2026-10-28T06:45:02Z",
-        "last_seen": "2026-12-15T06:45:01Z",
+        "last_seen": "2026-12-15T13:23:40Z",
         "reason": "repeated unknown entity found in generated public-info items",
         "status": "pending"
       },
@@ -922,7 +918,7 @@
         "evidence_url": "https://www.utu.is/auglysingar/skipulagsauglysing-birt-dags-10-desember-2026/",
         "seen_count": 3,
         "first_seen": "2026-10-16T06:45:01Z",
-        "last_seen": "2026-12-15T06:45:01Z",
+        "last_seen": "2026-12-15T13:23:40Z",
         "reason": "repeated unknown entity found in generated public-info items",
         "status": "pending"
       },
@@ -934,7 +930,7 @@
         "evidence_url": "https://gagnagrunnur.ees.is/32024l1275",
         "seen_count": 3,
         "first_seen": "2026-11-02T17:10:48Z",
-        "last_seen": "2026-12-15T06:45:01Z",
+        "last_seen": "2026-12-15T13:23:40Z",
         "reason": "repeated unknown entity found in generated public-info items",
         "status": "pending"
       },
@@ -958,7 +954,7 @@
         "evidence_url": "https://skipulagsgatt.is/issues/5623",
         "seen_count": 1,
         "first_seen": "2026-11-27T06:45:01Z",
-        "last_seen": "2026-12-15T06:45:01Z",
+        "last_seen": "2026-12-15T13:23:40Z",
         "reason": "unknown entity found in generated public-info items",
         "status": "pending"
       },
@@ -982,7 +978,7 @@
         "evidence_url": "https://skipulagsgatt.is/issues/5770",
         "seen_count": 2,
         "first_seen": "2026-11-27T06:45:01Z",
-        "last_seen": "2026-12-15T06:45:01Z",
+        "last_seen": "2026-12-15T13:23:40Z",
         "reason": "unknown entity found in generated public-info items",
         "status": "pending"
       },
@@ -1006,7 +1002,7 @@
         "evidence_url": "https://skipulagsgatt.is/issues/5709",
         "seen_count": 3,
         "first_seen": "2026-11-27T06:45:01Z",
-        "last_seen": "2026-12-15T06:45:01Z",
+        "last_seen": "2026-12-15T13:23:40Z",
         "reason": "repeated unknown entity found in generated public-info items",
         "status": "pending"
       }
@@ -1094,10 +1090,6 @@
         "landsnet-homepage-coverage": {
           "url": "https://www.landsnet.is/",
           "reason": "Bounded supported homepage flight links and four first-party article details; not complete news/archive/procurement coverage; legacy route limitations retained separately"
-        },
-        "landsnet-homepage-budget": {
-          "url": "https://www.landsnet.is/",
-          "reason": "Incomplete: four-detail homepage supplement budget exhausted"
         },
         "nordurthing-coverage": {
           "url": "https://www.nordurthing.is/is/frettir",
@@ -1300,8 +1292,7 @@
           "no_matching_keywords": 11
         },
         "braggi-planning": {
-          "non_project_announcement_noise": 6,
-          "no_matching_keywords": 5
+          "no_matching_keywords": 6
         },
         "vegagerdin": {
           "undated": 11,
@@ -1337,8 +1328,9 @@
           "outside_window": 1
         },
         "reykjavik": {
-          "no_matching_keywords": 45,
-          "outside_window": 3
+          "no_matching_keywords": 43,
+          "outside_window": 3,
+          "no_matching_detail_keywords": 1
         },
         "kopavogur": {
           "no_matching_keywords": 24
@@ -1371,8 +1363,7 @@
           "no_matching_keywords": 27
         },
         "mosfellsbaer": {
-          "no_matching_keywords": 38,
-          "no_matching_detail_keywords": 1,
+          "no_matching_keywords": 39,
           "undated": 1
         },
         "arborg": {
@@ -1429,12 +1420,366 @@
       }
     }
   },
-  "count": 548,
+  "count": 560,
   "counts_by_intelligence_type": {
-    "public_record": 517,
+    "public_record": 529,
     "reference_tracker": 31
   },
   "items": [
+    {
+      "id": "skgatt:1432/2026",
+      "lane": "planning",
+      "title": "Gaddstaðaeyja Endurauglýsing",
+      "entity": "Rangárþing ytra",
+      "case_number": "1432/2026",
+      "plan_type": "deiliskipulag",
+      "status": "Auglýsing tillögu",
+      "date": "2026-12-15",
+      "review_deadline": "2027-01-27",
+      "summary": "Sveitarstjórn Rangárþings ytra samþykkti að hefja vinnu við gerð nýs deiliskipulags fyrir Gaddstaðaeyju. Í deiliskipulagstillögunni er mörkuð stefna um uppbyggingu hótels, gestahúsa, baðlóns og annarrar tengdrar ferðaþjónustu í eyjunni ásamt nýrri brúartengingu yfir eystri kvísl Ytri-Rangár. Tillaga að deiliskipulagi var auglýst samhliða samsvarandi tillögu…",
+      "url": "https://skipulagsgatt.is/issues/5787",
+      "sector_tags": [
+        "tourism-infrastructure"
+      ],
+      "sector_evidence_role": "project_or_sector_context",
+      "sector_eligibility": {
+        "iceland_project_evidence": false,
+        "facility_relevance": true,
+        "project_eligible": false,
+        "eligibility_reason": "iceland_project_not_verified",
+        "current_dated_signal": false,
+        "source_date": "2026-12-15",
+        "assessed_on": "2026-12-15",
+        "new_milestone_verified": false,
+        "newsletter_ready": false,
+        "editorial_review": "required; evidence tags do not verify project identity, stage or a new milestone"
+      },
+      "intelligence_type": "public_record"
+    },
+    {
+      "id": "planning:braggi-planning:staekkun-seidaeldisstodvar-ad-nupum-iii-ur-120-tonna-i-300-tonna-hamarkslifmassa",
+      "lane": "planning",
+      "source": "braggi-planning",
+      "title": "Stækkun seiðaeldisstöðvar að Núpum III úr 120 tonna í 300 tonna hámarkslífmassa",
+      "entity": "Braggi",
+      "status": "published",
+      "date": "2026-12-15",
+      "summary": "Húsnæðis-, mannvirkja- og skipulagsstofnun hefur móttekið matsskyldutilkynningu vegna fyrirhugaðrar stækkunar á seiðaeldisstöð Samherja fiskeldis ehf. að Núpum III í sveitarfélaginu Ölfusi. Málið er nú til meðferðar hjá skipulags- og umhverfismatssvi",
+      "url": "https://braggi.is/staekkun-seidaeldisstodvar-ad-nupum-iii-ur-120-tonna-i-300-tonna-hamarkslifmassa/",
+      "keywords_matched": [
+        "aquaculture-fish-production",
+        "umhverfismat"
+      ],
+      "evidence_type": "secondary_report",
+      "sector_tags": [
+        "aquaculture-fish-production"
+      ],
+      "sector_evidence_role": "project_or_sector_context",
+      "sector_eligibility": {
+        "iceland_project_evidence": true,
+        "facility_relevance": true,
+        "project_eligible": true,
+        "eligibility_reason": "eligible_project_context",
+        "current_dated_signal": true,
+        "source_date": "2026-12-15",
+        "assessed_on": "2026-12-15",
+        "new_milestone_verified": false,
+        "newsletter_ready": false,
+        "editorial_review": "required; evidence tags do not verify project identity, stage or a new milestone"
+      },
+      "sector_subtopics": [
+        "land-based-aquaculture"
+      ],
+      "intelligence_type": "public_record"
+    },
+    {
+      "id": "planning:braggi-planning:hnodraholt-sudur-haholt-utbod-a-gatnagerd-og-lognum-samthykkt",
+      "lane": "planning",
+      "source": "braggi-planning",
+      "title": "Hnoðraholt suður - Háholt: Útboð á gatnagerð og lögnum samþykkt",
+      "entity": "Braggi",
+      "status": "published",
+      "date": "2026-12-15",
+      "summary": "Bæjarráð Garðabæjar hefur samþykkt að taka tilboði verktakafyrirtækisins Dráttarbíla Vélaleigu ehf. í gatnagerð og lagnir í Hnoðraholti suður – Háholti fyrir 529.971.324 krónur. Verktakinn átti lægsta tilboðið í útboðinu, sem tók til framkvæmda við g",
+      "url": "https://braggi.is/hnodraholt-sudur-haholt-utbod-a-gatnagerd-og-lognum-samthykkt/",
+      "keywords_matched": [
+        "opinber innkaup"
+      ],
+      "evidence_type": "secondary_report",
+      "sector_tags": [],
+      "sector_eligibility": {
+        "iceland_project_evidence": false,
+        "facility_relevance": false,
+        "project_eligible": false,
+        "eligibility_reason": "no_material_sector_evidence",
+        "current_dated_signal": false,
+        "source_date": "2026-12-15",
+        "assessed_on": "2026-12-15",
+        "new_milestone_verified": false,
+        "newsletter_ready": false,
+        "editorial_review": "required; evidence tags do not verify project identity, stage or a new milestone"
+      },
+      "intelligence_type": "public_record"
+    },
+    {
+      "id": "planning:braggi-planning:haustbraut-2-byggingarleyfi-samthykkt-fyrir-busetukjarna-med-sjo-ibudum",
+      "lane": "planning",
+      "source": "braggi-planning",
+      "title": "Haustbraut 2: Byggingarleyfi samþykkt fyrir búsetukjarna með sjö íbúðum",
+      "entity": "Braggi",
+      "status": "published",
+      "date": "2026-12-15",
+      "summary": "Bæjarráð Garðabæjar hefur staðfest afgreiðslu byggingarfulltrúa um að veita Garðabæ byggingarleyfi fyrir búsetukjarna að Haustbraut 2. Samkvæmt hinu samþykkta leyfi er gert ráð fyrir því að byggingin muni hýsa sjö íbúðir auk þess sem þar verða stoðrý",
+      "url": "https://braggi.is/haustbraut-2-byggingarleyfi-samthykkt-fyrir-busetukjarna-med-sjo-ibudum/",
+      "keywords_matched": [
+        "bygging"
+      ],
+      "evidence_type": "secondary_report",
+      "sector_tags": [],
+      "sector_eligibility": {
+        "iceland_project_evidence": false,
+        "facility_relevance": false,
+        "project_eligible": false,
+        "eligibility_reason": "no_material_sector_evidence",
+        "current_dated_signal": false,
+        "source_date": "2026-12-15",
+        "assessed_on": "2026-12-15",
+        "new_milestone_verified": false,
+        "newsletter_ready": false,
+        "editorial_review": "required; evidence tags do not verify project identity, stage or a new milestone"
+      },
+      "intelligence_type": "public_record"
+    },
+    {
+      "id": "planning:braggi-planning:gistiheimili-vikur-fyrir-thremur-ibudum-vid-solvallagotu",
+      "lane": "planning",
+      "source": "braggi-planning",
+      "title": "Gistiheimili víkur fyrir þremur íbúðum við Sólvallagötu",
+      "entity": "Braggi",
+      "status": "published",
+      "date": "2026-12-15",
+      "summary": "Gistiheimili við Sólvallagötu 11 í Keflavík verður breytt í íbúðarhúsnæði eftir að skipulagsráð Reykjanesbæjar samþykkti erindi þess efnis á fundi sínum 11. desember. Framkvæmdirnar felast í því að innrétta þrjár íbúðir í húsnæðinu í stað þeirra gist",
+      "url": "https://braggi.is/gistiheimili-vikur-fyrir-thremur-ibudum-vid-solvallagotu/",
+      "keywords_matched": [
+        "tourism-infrastructure"
+      ],
+      "evidence_type": "secondary_report",
+      "sector_tags": [
+        "tourism-infrastructure"
+      ],
+      "sector_evidence_role": "conversion_away_from_tourism",
+      "sector_eligibility": {
+        "iceland_project_evidence": true,
+        "facility_relevance": true,
+        "project_eligible": false,
+        "eligibility_reason": "conversion_away_from_tourism",
+        "current_dated_signal": false,
+        "source_date": "2026-12-15",
+        "assessed_on": "2026-12-15",
+        "new_milestone_verified": false,
+        "newsletter_ready": false,
+        "editorial_review": "required; evidence tags do not verify project identity, stage or a new milestone"
+      },
+      "intelligence_type": "public_record"
+    },
+    {
+      "id": "planning:braggi-planning:gaddstadaeyja-endurauglysing",
+      "lane": "planning",
+      "source": "braggi-planning",
+      "title": "Gaddstaðaeyja Endurauglýsing",
+      "entity": "Braggi",
+      "status": "published",
+      "date": "2026-12-15",
+      "summary": "Í Rangárþingi ytra hefur verið tekin ákvörðun um að endurauglýsa nýtt deiliskipulag fyrir Gaddstaðaeyju samhliða breytingu á aðalskipulagi sveitarfélagsins. Í tillögunni er mörkuð stefna um umfangsmikla uppbyggingu ferðaþjónustu á svæðinu, þar sem ge",
+      "url": "https://braggi.is/gaddstadaeyja-endurauglysing/",
+      "keywords_matched": [
+        "skipulag"
+      ],
+      "evidence_type": "secondary_report",
+      "sector_tags": [],
+      "sector_eligibility": {
+        "iceland_project_evidence": false,
+        "facility_relevance": false,
+        "project_eligible": false,
+        "eligibility_reason": "no_material_sector_evidence",
+        "current_dated_signal": false,
+        "source_date": "2026-12-15",
+        "assessed_on": "2026-12-15",
+        "new_milestone_verified": false,
+        "newsletter_ready": false,
+        "editorial_review": "required; evidence tags do not verify project identity, stage or a new milestone"
+      },
+      "intelligence_type": "public_record"
+    },
+    {
+      "id": "planning:braggi-planning:akvordun-um-deiliskipulag-gauksstada-felld-ur-gildi",
+      "lane": "planning",
+      "source": "braggi-planning",
+      "title": "Ákvörðun um deiliskipulag Gauksstaða felld úr gildi",
+      "entity": "Braggi",
+      "status": "published",
+      "date": "2026-12-15",
+      "summary": "Úrskurðarnefnd umhverfis- og auðlindamála hefur fellt úr gildi ákvörðun bæjarstjórnar Suðurnesjabæjar um að samþykkja tillögu að deiliskipulagi Gauksstaða. Ákvörðunin var tekin 3. júní 2026. Nefndin taldi að breytingar á skipulagstillögunni hefðu ver",
+      "url": "https://braggi.is/akvordun-um-deiliskipulag-gauksstada-felld-ur-gildi/",
+      "keywords_matched": [
+        "skipulag"
+      ],
+      "evidence_type": "secondary_report",
+      "sector_tags": [],
+      "sector_eligibility": {
+        "iceland_project_evidence": false,
+        "facility_relevance": false,
+        "project_eligible": false,
+        "eligibility_reason": "no_material_sector_evidence",
+        "current_dated_signal": false,
+        "source_date": "2026-12-15",
+        "assessed_on": "2026-12-15",
+        "new_milestone_verified": false,
+        "newsletter_ready": false,
+        "editorial_review": "required; evidence tags do not verify project identity, stage or a new milestone"
+      },
+      "intelligence_type": "public_record"
+    },
+    {
+      "id": "kaerunefnd:48/2026:04f110388e871fa9afbe",
+      "lane": "kaerunefnd",
+      "title": "Mál nr. 48/2026. Ákvörðun kærunefndar útboðsmála, aðgangur að gögnum.",
+      "entity": "Kærunefnd útboðsmála",
+      "board": "Kærunefnd útboðsmála",
+      "case_number": "48/2026",
+      "keywords_matched": [
+        "útboð"
+      ],
+      "status": "ruling",
+      "date": "2026-12-15",
+      "published_at": "2026-12-15",
+      "date_kind": "source_publication",
+      "date_source": "dated_source_url",
+      "source_last_modified": "2026-12-15",
+      "url": "https://www.stjornarradid.is/gogn/urskurdir-og-alit-/stakur-urskurdur/2026-12-15-mal-nr-48-2026-akvordun-kaerunefndar-utbodsmala-adgangur-ad-gognum",
+      "decision_date": "2026-12-10",
+      "complainant": "Línuborun ehf",
+      "contracting_authority": "Rarik ohf.",
+      "winning_bidder": null,
+      "procurement_subject": "Með kæru móttekinni hjá kærunefnd útboðsmála 4. september 2026 kærði Línuborun ehf. (hér eftir „kærandi“) útboð Rarik ohf. (hér eftir „varnaraðili“) nr. 26012 auðkennt „Strenglögn Jökuldalur 1. áfangi“.",
+      "tender_number": "26012",
+      "outcomes": [
+        "rejected",
+        "document_access_granted"
+      ],
+      "istak_party": false,
+      "summary": "Línuborun ehf. gegn Rarik ohf. og Vökvaþjónustu Kópaskers ehf. Kæranda, Línuborun ehf., er veittur aðgangur að skjali sem auðkennt er „Fskj. 1_Minnisblað_Rökstuðningur fyrir höfnun óeðlilega lágs tilboðs_TRÚNAÐARSKJAL.pdf“, sem fylgdi með greinargerð varnaraðila 25. september 2026. Að öðru leyti er kröfu kæranda um afléttingu trúnaðar yfir trúnaðargögnum málsins hafnað.",
+      "content_evidence": [
+        "Línuborun ehf. gegn Rarik ohf. og Vökvaþjónustu Kópaskers ehf.",
+        "Kæranda, Línuborun ehf., er veittur aðgangur að skjali sem auðkennt er „Fskj. 1_Minnisblað_Rökstuðningur fyrir höfnun óeðlilega lágs tilboðs_TRÚNAÐARSKJAL.pdf“, sem fylgdi með greinargerð varnaraðila 25. september 2026. Að öðru leyti er kröfu kæranda um afléttingu trúnaðar yfir trúnaðargögnum málsins hafnað."
+      ],
+      "respondents": "Rarik ohf. og Vökvaþjónustu Kópaskers ehf",
+      "outcome_text": "Kæranda, Línuborun ehf., er veittur aðgangur að skjali sem auðkennt er „Fskj. 1_Minnisblað_Rökstuðningur fyrir höfnun óeðlilega lágs tilboðs_TRÚNAÐARSKJAL.pdf“, sem fylgdi með greinargerð varnaraðila 25. september 2026. Að öðru leyti er kröfu kæranda um afléttingu trúnaðar yfir trúnaðargögnum málsins hafnað.",
+      "outcome_scope": "operative requests only; not a whole-case success/failure or award",
+      "content_enrichment_complete": true,
+      "sector_tags": [],
+      "sector_eligibility": {
+        "iceland_project_evidence": false,
+        "facility_relevance": false,
+        "project_eligible": false,
+        "eligibility_reason": "no_material_sector_evidence",
+        "current_dated_signal": false,
+        "source_date": "2026-12-15",
+        "assessed_on": "2026-12-15",
+        "new_milestone_verified": false,
+        "newsletter_ready": false,
+        "editorial_review": "required; evidence tags do not verify project identity, stage or a new milestone"
+      },
+      "intelligence_type": "public_record"
+    },
+    {
+      "id": "announcement:braggi-planning:seldu-ibudir-fyrir-2-5-milljarda-en-kaupendur-sitja-uppi-med-gallana",
+      "lane": "announcement",
+      "source": "braggi-planning",
+      "title": "Seldu íbúðir fyrir 2,5 milljarða en kaupendur sitja uppi með gallana",
+      "entity": "Braggi",
+      "status": "published",
+      "date": "2026-12-15",
+      "summary": "Úttekt Bragga á Brautarholti 18–20: hvert peningarnir fóru, hver ber 72 milljóna gallakröfu og hvað frumvarpið um breytt byggingareftirlit myndi breyta fyrir kaupendur.",
+      "url": "https://braggi.is/seldu-ibudir-fyrir-2-5-milljarda-en-kaupendur-sitja-uppi-med-gallana/",
+      "keywords_matched": [
+        "bygging"
+      ],
+      "evidence_type": "secondary_report",
+      "sector_tags": [],
+      "sector_eligibility": {
+        "iceland_project_evidence": false,
+        "facility_relevance": false,
+        "project_eligible": false,
+        "eligibility_reason": "no_material_sector_evidence",
+        "current_dated_signal": false,
+        "source_date": "2026-12-15",
+        "assessed_on": "2026-12-15",
+        "new_milestone_verified": false,
+        "newsletter_ready": false,
+        "editorial_review": "required; evidence tags do not verify project identity, stage or a new milestone"
+      },
+      "intelligence_type": "public_record"
+    },
+    {
+      "id": "announcement:braggi-planning:haskoli-profar-orstaura-sem-baedi-styrkja-og-hita-eldri-byggingar-ce4e4c1d",
+      "lane": "announcement",
+      "source": "braggi-planning",
+      "title": "Háskóli prófar örstaura sem bæði styrkja og hita eldri byggingar",
+      "entity": "Braggi",
+      "status": "published",
+      "date": "2026-12-15",
+      "summary": "Háskólinn í Surrey í Bretlandi leiðir nú nýtt rannsóknarverkefni þar sem kannað er hvernig svokallaðir orkuörstaurar geta bæði veitt eldri byggingum burðarþolsstyrkingu og séð þeim fyrir hitun og kælingu. Verkefnið kostar um 2,1 milljón sterlingspund",
+      "url": "https://braggi.is/haskoli-profar-orstaura-sem-baedi-styrkja-og-hita-eldri-byggingar-ce4e4c1d/",
+      "keywords_matched": [
+        "bygging"
+      ],
+      "evidence_type": "secondary_report",
+      "sector_tags": [],
+      "sector_eligibility": {
+        "iceland_project_evidence": false,
+        "facility_relevance": false,
+        "project_eligible": false,
+        "eligibility_reason": "no_material_sector_evidence",
+        "current_dated_signal": false,
+        "source_date": "2026-12-15",
+        "assessed_on": "2026-12-15",
+        "new_milestone_verified": false,
+        "newsletter_ready": false,
+        "editorial_review": "required; evidence tags do not verify project identity, stage or a new milestone"
+      },
+      "intelligence_type": "public_record"
+    },
+    {
+      "id": "announcement:braggi-planning:getur-framhlid-huss-borgad-sig-upp-med-solarorku-1e8b6759",
+      "lane": "announcement",
+      "source": "braggi-planning",
+      "title": "Getur framhlið húss borgað sig upp með sólarorku?",
+      "entity": "Braggi",
+      "status": "published",
+      "date": "2026-12-15",
+      "summary": "Samþætting sólarsella í framhliðar bygginga getur skilað verðmætum sem ná langt út fyrir hefðbundna orkuframleiðslu, minni rafmagnsreikninga og samdrátt í kolefnislosun. Slíkar sólarklæðningar geta jafnað út umhverfisáhrif eigin framleiðslu, lækkað r",
+      "url": "https://braggi.is/getur-framhlid-huss-borgad-sig-upp-med-solarorku-1e8b6759/",
+      "keywords_matched": [
+        "bygging",
+        "umhverfismat"
+      ],
+      "evidence_type": "secondary_report",
+      "sector_tags": [],
+      "sector_eligibility": {
+        "iceland_project_evidence": false,
+        "facility_relevance": false,
+        "project_eligible": false,
+        "eligibility_reason": "no_material_sector_evidence",
+        "current_dated_signal": false,
+        "source_date": "2026-12-15",
+        "assessed_on": "2026-12-15",
+        "new_milestone_verified": false,
+        "newsletter_ready": false,
+        "editorial_review": "required; evidence tags do not verify project identity, stage or a new milestone"
+      },
+      "intelligence_type": "public_record"
+    },
     {
       "id": "veitur-project-updates:aaa5bee50225a271d4:2026-12-14:ccc08d9baa",
       "lane": "announcement",
@@ -1669,126 +2014,6 @@
         "umhverfismat"
       ],
       "evidence_type": "first_party",
-      "sector_tags": [],
-      "sector_eligibility": {
-        "iceland_project_evidence": false,
-        "facility_relevance": false,
-        "project_eligible": false,
-        "eligibility_reason": "no_material_sector_evidence",
-        "current_dated_signal": false,
-        "source_date": "2026-12-14",
-        "assessed_on": "2026-12-15",
-        "new_milestone_verified": false,
-        "newsletter_ready": false,
-        "editorial_review": "required; evidence tags do not verify project identity, stage or a new milestone"
-      },
-      "intelligence_type": "public_record"
-    },
-    {
-      "id": "planning:braggi-planning:tillaga-um-breytingu-a-deiliskipulagi-fyrir-hotel-valaskjalf-visud-til-heimastjo",
-      "lane": "planning",
-      "source": "braggi-planning",
-      "title": "Tillaga um breytingu á deiliskipulagi fyrir Hótel Valaskjálf vísuð til heimastjórnar",
-      "entity": "Braggi",
-      "status": "published",
-      "date": "2026-12-14",
-      "summary": "Umhverfis- og framkvæmdaráð Múlaþings hefur vísað tillögu um breytingu á deiliskipulagi fyrir Hótel Valaskjálf til heimastjórnar Fljótsdalshéraðs til staðfestingar. Tillagan felur í sér að samkomusalur við Skógarlönd 3A verði breyttur í gistirými. Rá",
-      "url": "https://braggi.is/tillaga-um-breytingu-a-deiliskipulagi-fyrir-hotel-valaskjalf-visud-til-heimastjo/",
-      "keywords_matched": [
-        "skipulag",
-        "tourism-infrastructure"
-      ],
-      "evidence_type": "secondary_report",
-      "sector_tags": [
-        "tourism-infrastructure"
-      ],
-      "sector_evidence_role": "project_or_sector_context",
-      "sector_eligibility": {
-        "iceland_project_evidence": false,
-        "facility_relevance": true,
-        "project_eligible": false,
-        "eligibility_reason": "iceland_project_not_verified",
-        "current_dated_signal": false,
-        "source_date": "2026-12-14",
-        "assessed_on": "2026-12-15",
-        "new_milestone_verified": false,
-        "newsletter_ready": false,
-        "editorial_review": "required; evidence tags do not verify project identity, stage or a new milestone"
-      },
-      "intelligence_type": "public_record"
-    },
-    {
-      "id": "planning:braggi-planning:samthykkt-deiliskipulag-fyrir-fristundabyggd-i-kollsstadasel",
-      "lane": "planning",
-      "source": "braggi-planning",
-      "title": "Samþykkt deiliskipulag fyrir frístundabyggð í Kollsstaðasel",
-      "entity": "Braggi",
-      "status": "published",
-      "date": "2026-12-14",
-      "summary": "Umhverfis- og framkvæmdaráð Múlaþings samþykkti deiliskipulag fyrir frístundabyggð í landi Kollsstaðasels. Ráðið telur að með lagfæringum og skýringum sem lagðar voru til hafi verið brugðist við framkomnum ábendingum. Tillagan er nú lögð fram fyrir h",
-      "url": "https://braggi.is/samthykkt-deiliskipulag-fyrir-fristundabyggd-i-kollsstadasel/",
-      "keywords_matched": [
-        "skipulag"
-      ],
-      "evidence_type": "secondary_report",
-      "sector_tags": [],
-      "sector_eligibility": {
-        "iceland_project_evidence": false,
-        "facility_relevance": false,
-        "project_eligible": false,
-        "eligibility_reason": "no_material_sector_evidence",
-        "current_dated_signal": false,
-        "source_date": "2026-12-14",
-        "assessed_on": "2026-12-15",
-        "new_milestone_verified": false,
-        "newsletter_ready": false,
-        "editorial_review": "required; evidence tags do not verify project identity, stage or a new milestone"
-      },
-      "intelligence_type": "public_record"
-    },
-    {
-      "id": "planning:braggi-planning:fifutun-4-6-a-egilsstodum-breyting-a-deiliskipulagi-fyrir-fjolbylishus",
-      "lane": "planning",
-      "source": "braggi-planning",
-      "title": "Fífutún 4-6 á Egilsstöðum: Breyting á deiliskipulagi fyrir fjölbýlishús",
-      "entity": "Braggi",
-      "status": "published",
-      "date": "2026-12-14",
-      "summary": "Umhverfis- og framkvæmdaráð Múlaþings samþykkti á 202. fundi sínum þann 14. desember 2026 óverulega breytingu á deiliskipulagi íbúðasvæðis við Votahvamm á Egilsstöðum, sem snýr að lóðunum við Fífutún 4 og 6. Breytingin gerir ráð fyrir því að lóðirnar",
-      "url": "https://braggi.is/fifutun-4-6-a-egilsstodum-breyting-a-deiliskipulagi-fyrir-fjolbylishus/",
-      "keywords_matched": [
-        "skipulag"
-      ],
-      "evidence_type": "secondary_report",
-      "sector_tags": [],
-      "sector_eligibility": {
-        "iceland_project_evidence": false,
-        "facility_relevance": false,
-        "project_eligible": false,
-        "eligibility_reason": "no_material_sector_evidence",
-        "current_dated_signal": false,
-        "source_date": "2026-12-14",
-        "assessed_on": "2026-12-15",
-        "new_milestone_verified": false,
-        "newsletter_ready": false,
-        "editorial_review": "required; evidence tags do not verify project identity, stage or a new milestone"
-      },
-      "intelligence_type": "public_record"
-    },
-    {
-      "id": "planning:braggi-planning:deiliskipulagsbreyting-vid-fifutun-4-6-a-egilsstodum-samthykkt",
-      "lane": "planning",
-      "source": "braggi-planning",
-      "title": "Deiliskipulagsbreyting við Fífutún 4-6 á Egilsstöðum samþykkt",
-      "entity": "Braggi",
-      "status": "published",
-      "date": "2026-12-14",
-      "summary": "Umhverfis- og framkvæmdaráð Múlaþings samþykkti á fjarfundi sínum þann 14. desember 2026 óverulega breytingu á deiliskipulagi íbúðasvæðis við Votahvamm á Egilsstöðum. Breytingin nær til lóðanna við Fífutún 4 og 6 og felur í sér að lóðirnar tvær verða",
-      "url": "https://braggi.is/deiliskipulagsbreyting-vid-fifutun-4-6-a-egilsstodum-samthykkt/",
-      "keywords_matched": [
-        "skipulag"
-      ],
-      "evidence_type": "secondary_report",
       "sector_tags": [],
       "sector_eligibility": {
         "iceland_project_evidence": false,
@@ -2705,9 +2930,9 @@
       "entity": "Rangárþing ytra",
       "case_number": "1408/2026",
       "plan_type": "adalskipulag",
-      "status": "Athugun fyrir auglýsingu",
+      "status": "Auglýsing tillögu",
       "date": "2026-12-10",
-      "review_deadline": "2027-01-07",
+      "review_deadline": "2027-01-27",
       "summary": "Sveitarstjórn Rangárþings ytra samþykkti á fundi sínum 9.12.2026 uppfærða tillögu til auglýsingar að breytingum á landnotkun í aðalskipulagi Rangárþings ytra 2016-2028 fyrir Gaddstaðaeyju. Í hinni uppfærðu tillögu hefur verið tekið mið af framkomnum athugasemdum og ábendingum umsagnaraðila, m.a. með því að minnka verslunar- og þjónustusvæðið VÞ43 þannig að…",
       "url": "https://skipulagsgatt.is/issues/5763",
       "sector_tags": [],
@@ -5672,6 +5897,33 @@
       "review_deadline": "2027-01-05",
       "summary": "Sótt er um að byggja 23 m² viðbyggingu við einbýlishús.",
       "url": "https://skipulagsgatt.is/issues/5711",
+      "sector_tags": [],
+      "sector_eligibility": {
+        "iceland_project_evidence": false,
+        "facility_relevance": false,
+        "project_eligible": false,
+        "eligibility_reason": "no_material_sector_evidence",
+        "current_dated_signal": false,
+        "source_date": "2026-11-26",
+        "assessed_on": "2026-12-15",
+        "new_milestone_verified": false,
+        "newsletter_ready": false,
+        "editorial_review": "required; evidence tags do not verify project identity, stage or a new milestone"
+      },
+      "intelligence_type": "public_record"
+    },
+    {
+      "id": "skgatt:1355/2026",
+      "lane": "planning",
+      "title": "Bláholt. Óv br dsk",
+      "entity": "Rangárþing ytra",
+      "case_number": "1355/2026",
+      "plan_type": "deiliskipulag",
+      "status": "Endanleg gögn",
+      "date": "2026-11-26",
+      "review_deadline": "2027-01-12",
+      "summary": "Sveitarstjórn Rangárþings ytra hefur samþykkt óverulega breytingu á gildandi deiliskipulagi fyrir Bláholt, áður Hallstún L190888. Upphaflegt deiliskipulag var birt í B-deild 26.10.2021. Gerðar hafa verið tvær breytingar á því síðan með birtingu í B-deild 3.9.2025 og 7.10.2026. Í þessari breytingu er gert ráð fyrir að stækka byggingareit B1 um 15 metra og ve…",
+      "url": "https://skipulagsgatt.is/issues/5710",
       "sector_tags": [],
       "sector_eligibility": {
         "iceland_project_evidence": false,
@@ -9421,7 +9673,7 @@
     {
       "id": "kaerunefnd:39/2026:3ff7a1b527f09218e0f1",
       "lane": "kaerunefnd",
-      "title": "Mál nr. 39/2026. Ákvörðun kærunefndar útboðsmála.",
+      "title": "2026 11 03 mal nr 39 2026 akvordun kaerunefndar utbodsmala",
       "entity": "Kærunefnd útboðsmála",
       "board": "Kærunefnd útboðsmála",
       "case_number": "39/2026",
@@ -9435,26 +9687,17 @@
       "date_source": "dated_source_url",
       "source_last_modified": "2026-11-11",
       "url": "https://www.stjornarradid.is/gogn/urskurdir-og-alit-/stakur-urskurdur/2026-11-03-mal-nr-39-2026-akvordun-kaerunefndar-utbodsmala",
-      "decision_date": "2026-07-14",
-      "complainant": "D.Ing-Verk ehf",
-      "contracting_authority": "Garðabæjar",
-      "winning_bidder": "Gröfu og grjóts – Invit ehf.",
-      "procurement_subject": "Með kæru móttekinni hjá kærunefnd útboðsmála 25. júní 2026 kærði D.Ing-Verk ehf. (hér eftir „kærandi“) útboð Garðabæjar (hér eftir „varnaraðili“) nr. 25122 auðkennt „Arnarland – Gatnagerð og veitulagnir“.",
-      "tender_number": "25122",
-      "outcomes": [
-        "rejected"
-      ],
+      "decision_date": null,
+      "complainant": null,
+      "contracting_authority": null,
+      "winning_bidder": null,
+      "procurement_subject": null,
+      "tender_number": null,
+      "outcomes": [],
       "istak_party": false,
-      "summary": "D.Ing-Verk ehf. gegn Garðabæ og Gröfu og grjóti – Invit ehf. Hafnað er kröfu kæranda, D.Ing-Verk ehf., um að útboð varnaraðila, Garðabæjar, nr. 25122 auðkennt „Arnarland – Gatnagerð og veitulagnir“ verði stöðvað um stundarsakir.",
-      "content_evidence": [
-        "D.Ing-Verk ehf. gegn Garðabæ og Gröfu og grjóti – Invit ehf.",
-        "Hafnað er kröfu kæranda, D.Ing-Verk ehf., um að útboð varnaraðila, Garðabæjar, nr. 25122 auðkennt „Arnarland – Gatnagerð og veitulagnir“ verði stöðvað um stundarsakir."
-      ],
-      "respondents": "Garðabæ og Gröfu og grjóti – Invit ehf",
-      "winning_bidder_role": "selected bidder in challenged decision; not verified final award",
-      "outcome_text": "Hafnað er kröfu kæranda, D.Ing-Verk ehf., um að útboð varnaraðila, Garðabæjar, nr. 25122 auðkennt „Arnarland – Gatnagerð og veitulagnir“ verði stöðvað um stundarsakir.",
-      "outcome_scope": "operative requests only; not a whole-case success/failure or award",
-      "content_enrichment_complete": true,
+      "summary": "",
+      "content_evidence": [],
+      "content_enrichment_complete": false,
       "sector_tags": [],
       "sector_eligibility": {
         "iceland_project_evidence": false,
@@ -9776,6 +10019,33 @@
       "intelligence_type": "public_record"
     },
     {
+      "id": "skgatt:1253/2026",
+      "lane": "planning",
+      "title": "Svínhagi, Fitjahraun 9, breyting á deiliskipulagi.",
+      "entity": "Rangárþing ytra",
+      "case_number": "1253/2026",
+      "plan_type": "deiliskipulag",
+      "status": "Endanleg gögn",
+      "date": "2026-10-29",
+      "review_deadline": "2027-01-12",
+      "summary": "Deiliskipulag frístundabyggðar í landi Svínhaga var fyrst staðfest í nóvember 2013. Með breytingu á deiliskipulaginu dags. í janúar 2015, voru lóðirnar Höfðahraun 1 og Fuitjahraun 9 sameinaðar í eina lóð, Fitjahraun 9. Eigandi óskar eftir að gerð verði breyting á deiliskipulagi þar sem líðinni Fitjahraun 9 verði aftur skipt í tvær lóðir, eins og var fyrir b…",
+      "url": "https://skipulagsgatt.is/issues/5608",
+      "sector_tags": [],
+      "sector_eligibility": {
+        "iceland_project_evidence": false,
+        "facility_relevance": false,
+        "project_eligible": false,
+        "eligibility_reason": "no_material_sector_evidence",
+        "current_dated_signal": false,
+        "source_date": "2026-10-29",
+        "assessed_on": "2026-12-15",
+        "new_milestone_verified": false,
+        "newsletter_ready": false,
+        "editorial_review": "required; evidence tags do not verify project identity, stage or a new milestone"
+      },
+      "intelligence_type": "public_record"
+    },
+    {
       "id": "skgatt:1241/2026",
       "lane": "planning",
       "title": "Breyting á deiliskipulagi Hvaleyrarholts Suð-Vestur vegna Suðurholts 2b",
@@ -9795,6 +10065,33 @@
         "eligibility_reason": "no_material_sector_evidence",
         "current_dated_signal": false,
         "source_date": "2026-10-29",
+        "assessed_on": "2026-12-15",
+        "new_milestone_verified": false,
+        "newsletter_ready": false,
+        "editorial_review": "required; evidence tags do not verify project identity, stage or a new milestone"
+      },
+      "intelligence_type": "public_record"
+    },
+    {
+      "id": "skgatt:1248/2026",
+      "lane": "planning",
+      "title": "Borgir - Breyting á deiliskipulagi",
+      "entity": "Rangárþing ytra",
+      "case_number": "1248/2026",
+      "plan_type": "deiliskipulag",
+      "status": "Endanleg gögn",
+      "date": "2026-10-28",
+      "review_deadline": "2027-01-12",
+      "summary": "Landeigandi hefur lagt fram tillögu að breytingu á gildandi deiliskipulagi fyrir Borgir frá janúar 2021 þar sem byggingareitur verður stækkaður og aðlagaður að byggingu skemmu. Um óverulega breytingu var að ræða. Skipulagsnefnd samþykkir framlagða tillögu og telur að um óverulega breytingu sé að ræða þar sem tillagan felur einungis í sér stækkun núverandi b…",
+      "url": "https://skipulagsgatt.is/issues/5603",
+      "sector_tags": [],
+      "sector_eligibility": {
+        "iceland_project_evidence": false,
+        "facility_relevance": false,
+        "project_eligible": false,
+        "eligibility_reason": "no_material_sector_evidence",
+        "current_dated_signal": false,
+        "source_date": "2026-10-28",
         "assessed_on": "2026-12-15",
         "new_milestone_verified": false,
         "newsletter_ready": false,
@@ -10038,7 +10335,7 @@
       "plan_type": "deiliskipulag",
       "status": "Endanleg gögn",
       "date": "2026-10-21",
-      "review_deadline": "2026-12-24",
+      "review_deadline": "2027-01-12",
       "summary": "Embla – ferðaþjónusta ehf. óskar eftir að gerð verði breyting á deiliskupulagi frá 29.07.2010. Með deiliskipulagsbreytingunni er felt niður skipulag fyrir 3 íbúðarlóðir vestast í landi Leirubakka L164988. Breytingin felst í að lóðir fyrir íbúðarbyggð ásamt tilheyrandi byggingarreitum, skilmálum og öðrum skipulagsákvæðum sem þeim tengjast eru felldar úr gild…",
       "url": "https://skipulagsgatt.is/issues/5578",
       "sector_tags": [],
@@ -10196,6 +10493,33 @@
       "sector_tags": [],
       "sector_eligibility": {
         "iceland_project_evidence": false,
+        "facility_relevance": false,
+        "project_eligible": false,
+        "eligibility_reason": "no_material_sector_evidence",
+        "current_dated_signal": false,
+        "source_date": "2026-10-14",
+        "assessed_on": "2026-12-15",
+        "new_milestone_verified": false,
+        "newsletter_ready": false,
+        "editorial_review": "required; evidence tags do not verify project identity, stage or a new milestone"
+      },
+      "intelligence_type": "public_record"
+    },
+    {
+      "id": "skgatt:1190/2026",
+      "lane": "planning",
+      "title": "Deiliskipulagi Íþróttasvæðis við Hástein - Uppbygging líkamsræktaraðstöðu við íþróttamiðstöð og niðurrif eldri klefa",
+      "entity": "Vestmannaeyjabær",
+      "case_number": "1190/2026",
+      "plan_type": "deiliskipulag",
+      "status": "Athugun eftir auglýsingu",
+      "date": "2026-10-14",
+      "review_deadline": "2026-12-31",
+      "summary": "Vestmannaeyjabær í samstarfi við World Class fyrirhuga uppbyggingu líkamsræktaraðastöðu við Íþróttamiðstöð Vestmannaeyja. Tillaga að breyttu deiliskipulagi felur í sér nýjan byggingarreit á tveim hæðum fyrir líkamsræktaraðastöðu. Einnig er gert ráð fyrir niðurrifi á eldri klefum, stækkun á byggingarreit við inngang og nýju dvalarsvæði framan við íþróttamiðs…",
+      "url": "https://skipulagsgatt.is/issues/5545",
+      "sector_tags": [],
+      "sector_eligibility": {
+        "iceland_project_evidence": true,
         "facility_relevance": false,
         "project_eligible": false,
         "eligibility_reason": "no_material_sector_evidence",
@@ -16701,36 +17025,6 @@
       "intelligence_type": "public_record"
     },
     {
-      "id": "skgatt:1517/2025",
-      "lane": "planning",
-      "title": "Þjóðólfshagi 1. br á ask.",
-      "entity": "Rangárþing ytra",
-      "case_number": "1517/2025",
-      "plan_type": "adalskipulag",
-      "status": "Endanleg gögn",
-      "date": "2025-11-12",
-      "review_deadline": "2027-01-08",
-      "summary": "Rangárþing ytra vinnur að breytingu á Aðalskipulagi Rangárþings ytra 2016-2028, skv. 1. mgr. 36. gr. skipulagslaga nr. 123/2010. Breytingin nær til hluta úr jörðinni Þjóðólfshaga 1 þar sem áform eru uppi um rekstur gistiþjónustu í gistiskálum fyrir allt að 60 manns. Lögð er fram lýsing skipulagsáforma frá Eflu dags. 31.10.2024. Skipulags- og umferðarnefnd g…",
-      "url": "https://skipulagsgatt.is/issues/4174",
-      "sector_tags": [
-        "tourism-infrastructure"
-      ],
-      "sector_evidence_role": "project_or_sector_context",
-      "sector_eligibility": {
-        "iceland_project_evidence": false,
-        "facility_relevance": true,
-        "project_eligible": false,
-        "eligibility_reason": "iceland_project_not_verified",
-        "current_dated_signal": false,
-        "source_date": "2025-11-12",
-        "assessed_on": "2026-12-15",
-        "new_milestone_verified": false,
-        "newsletter_ready": false,
-        "editorial_review": "required; evidence tags do not verify project identity, stage or a new milestone"
-      },
-      "intelligence_type": "public_record"
-    },
-    {
       "id": "skgatt:1488/2025",
       "lane": "planning",
       "title": "Silfursmári 1-7",
@@ -17077,6 +17371,33 @@
       "intelligence_type": "public_record"
     },
     {
+      "id": "skgatt:0636/2025",
+      "lane": "planning",
+      "title": "Iðavellir 14b og Vatnsholt 2 nýtt deiliskipulag",
+      "entity": "Reykjanesbær",
+      "case_number": "0636/2025",
+      "plan_type": "deiliskipulag",
+      "status": "Athugun eftir auglýsingu",
+      "date": "2025-05-28",
+      "review_deadline": "2027-01-12",
+      "summary": "Samþykkt var á fundi Bæjarstjórnar þann 6. maí 2025 að veita Lóðarhöfum KSK eignir ehf. heimild til að auglýsa tillögu á deiliskipulagi fyrir reitinn Iðavellir 14b og Vatnsholt 2 skv. 2.mgr. 41. gr skipulagslaga. Þar sem helstu forsendur deiliskipulags koma fram í skilmálum aðalskipulags er ekki farið fram á að tekin sé saman lýsing skv. 1. mgr. 40. gr skip…",
+      "url": "https://skipulagsgatt.is/issues/3293",
+      "sector_tags": [],
+      "sector_eligibility": {
+        "iceland_project_evidence": false,
+        "facility_relevance": false,
+        "project_eligible": false,
+        "eligibility_reason": "no_material_sector_evidence",
+        "current_dated_signal": false,
+        "source_date": "2025-05-28",
+        "assessed_on": "2026-12-15",
+        "new_milestone_verified": false,
+        "newsletter_ready": false,
+        "editorial_review": "required; evidence tags do not verify project identity, stage or a new milestone"
+      },
+      "intelligence_type": "public_record"
+    },
+    {
       "id": "skgatt:0681/2025",
       "lane": "planning",
       "title": "Stígakerfi Akureyrar - útivistarslóðar - aðalskipulagsbreyting",
@@ -17096,6 +17417,33 @@
         "eligibility_reason": "no_material_sector_evidence",
         "current_dated_signal": false,
         "source_date": "2025-05-21",
+        "assessed_on": "2026-12-15",
+        "new_milestone_verified": false,
+        "newsletter_ready": false,
+        "editorial_review": "required; evidence tags do not verify project identity, stage or a new milestone"
+      },
+      "intelligence_type": "public_record"
+    },
+    {
+      "id": "skgatt:0653/2025",
+      "lane": "planning",
+      "title": "Hafnarsvæði H3 og samfélagsþjónustusvæði S4 - stækkun skipulagssvæðis",
+      "entity": "Sveitarfélagið Ölfus",
+      "case_number": "0653/2025",
+      "plan_type": "adalskipulag",
+      "status": "Endanleg gögn",
+      "date": "2025-05-14",
+      "review_deadline": "2027-01-12",
+      "summary": "Lögð er fram breyting á aðalskipulagi er snertir H3 og S4 auk svæðanna OP1 og OP3. Til stendur að útvíkka H3 til að efla hafnarsvæðið umhverfis Suðurvararbryggju. Þá stendur einnig til að stækka reit S4 til að hægt sé að koma fyrir hjúkrunarheimili í grennd við dagdvöl aldraðrar að Egilsbraut 9.",
+      "url": "https://skipulagsgatt.is/issues/3310",
+      "sector_tags": [],
+      "sector_eligibility": {
+        "iceland_project_evidence": false,
+        "facility_relevance": false,
+        "project_eligible": false,
+        "eligibility_reason": "no_material_sector_evidence",
+        "current_dated_signal": false,
+        "source_date": "2025-05-14",
         "assessed_on": "2026-12-15",
         "new_milestone_verified": false,
         "newsletter_ready": false,
@@ -17609,7 +17957,7 @@
       "case_number": "0853/2024",
       "status": "Álit HMS um umhverfismatsskýrslu",
       "date": "2024-07-02",
-      "review_deadline": "2027-01-08",
+      "review_deadline": "2027-01-12",
       "summary": "Vegagerðin áformar tvöföldun Reykjanesbrautar á 4,7 km löngum kafla milli Hafnavegar og Garðskagavegar.",
       "url": "https://skipulagsgatt.is/issues/1952",
       "sector_tags": [],
